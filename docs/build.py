@@ -89,7 +89,7 @@ EN = {
     # about
     "about_tag": "What is Tendies Wallpaper?",
     "about_h2": "Animated wallpapers for iPhone and iPad, done right",
-    "about_p": "Tendies Wallpaper is the brand behind a growing library of dynamic lock-screen wallpapers built for the Nugget ecosystem. Every wallpaper is packaged as a <strong>.tendies file</strong> &mdash; a PosterBoard wallpaper bundle that turns Apple's native lock screen into a living, breathing canvas. The full collection is hosted at <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "Tendies Wallpaper is the brand behind a growing library of dynamic lock-screen wallpapers built for the Nugget ecosystem. Every wallpaper is packaged as a <strong>.tendies file</strong> &mdash; a PosterBoard wallpaper bundle that turns Apple's native lock screen into a living, breathing canvas. The full collection is hosted at <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "Truly dynamic",
     "c1d": "Motion, depth and animation on the native lock screen, not a static image. Each tendies wallpaper is crafted to feel like a premium live screen.",
     "c2t": "No jailbreak",
@@ -97,7 +97,7 @@ EN = {
     "c3t": "Curated library",
     "c3d": "Anime, manga, sports, Marvel, space dreamscapes and more, a hand-picked gallery updated weekly on the Nugget Wallpaper site.",
     "c4t": "Powered by Nugget",
-    "c4d": "Built on the open-source <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget tool</a> by leminlimez, trusted by a community of thousands of users.",
+    "c4d": "Built on the open-source <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget tool</a> by leminlimez, trusted by a community of thousands of users.",
     "c5t": "iPhone &amp; iPad",
     "c5d": "Works across compatible iPhones and iPads running iOS and iPadOS 17 through 27, Dynamic Island or not.",
     "c6t": "Reversible &amp; safe",
@@ -126,12 +126,12 @@ EN = {
     "s3_d": "Open PosterBoard inside Nugget, select the file, then hit Apply Changes.",
     "s4_t": "Reboot &amp; enjoy",
     "s4_d": "After reboot, open the lock-screen editor and find your new wallpaper under Collections or Favorites.",
-    "install_note": "Facing an issue? Read the official <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper tutorial</a> or join the community channels below.",
+    "install_note": "Facing an issue? Read the official <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">Nugget Wallpaper tutorial</a> or join the community channels below.",
 
     # gallery
     "gallery_tag": "The library",
     "gallery_h2": "Browse the Tendies Wallpaper gallery",
-    "gallery_p": "Every tendies wallpaper below is hosted and downloadable on <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Sort the gallery by <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">Latest</a> or <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">Hot</a> to see what's trending.",
+    "gallery_p": "Every tendies wallpaper below is hosted and downloadable on <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Sort the gallery by <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">Latest</a> or <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">Hot</a> to see what's trending.",
     "g_t1": "Anime",
     "g_d1": "Evangelion, Sylphiette &amp; more",
     "g_t2": "Sports &amp; Marvel",
@@ -206,7 +206,7 @@ EN = {
     "foot_pol2": "Terms of Service",
     "foot_pol3": "DMCA Policy",
     "foot_pol4": "UGC Policy",
-    "copyright": "Tendies Wallpaper is an introduction and referral page for the curated wallpaper library hosted at <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Nugget wallpapers are applied via the open-source Nugget tool (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple, iPhone, iPad and iOS are trademarks of Apple Inc. This site is not affiliated with Apple.",
+    "copyright": "Tendies Wallpaper is an introduction and referral page for the curated wallpaper library hosted at <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Nugget wallpapers are applied via the open-source Nugget tool (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple, iPhone, iPad and iOS are trademarks of Apple Inc. This site is not affiliated with Apple.",
 
     # meta
     "title": "Tendies Wallpaper &mdash; iOS Dynamic Wallpapers for Nugget",
@@ -238,7 +238,7 @@ T["es"] = {
     "stat3b": "C\u00f3digo abierto y comunidad",
     "about_tag": "\u00bfQu\u00e9 es Tendies Wallpaper?",
     "about_h2": "Fondos animados para iPhone y iPad, bien hechos",
-    "about_p": "Tendies Wallpaper es la marca detr\u00e1s de una biblioteca creciente de fondos din\u00e1micos para la pantalla de bloqueo creados para el ecosistema Nugget. Cada fondo se empaqueta como un <strong>archivo .tendies</strong> &mdash; un paquete de fondos de PosterBoard que convierte la pantalla de bloqueo nativa de Apple en un lienzo vivo. La colecci\u00f3n completa se aloja en <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "Tendies Wallpaper es la marca detr\u00e1s de una biblioteca creciente de fondos din\u00e1micos para la pantalla de bloqueo creados para el ecosistema Nugget. Cada fondo se empaqueta como un <strong>archivo .tendies</strong> &mdash; un paquete de fondos de PosterBoard que convierte la pantalla de bloqueo nativa de Apple en un lienzo vivo. La colecci\u00f3n completa se aloja en <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "Realmente din\u00e1micos",
     "c1d": "Movimiento, profundidad y animaci\u00f3n en la pantalla de bloqueo nativa, no una imagen est\u00e1tica. Cada fondo tendies est\u00e1 dise\u00f1ado para sentirse como una pantalla en vivo premium.",
     "c2t": "Sin jailbreak",
@@ -246,7 +246,7 @@ T["es"] = {
     "c3t": "Biblioteca curada",
     "c3d": "Anime, manga, deportes, Marvel, paisajes espaciales y m\u00e1s: una galer\u00eda seleccionada que se actualiza cada semana en el sitio de Nugget Wallpaper.",
     "c4t": "Impulsado por Nugget",
-    "c4d": "Construido sobre la herramienta de c\u00f3digo abierto <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> de leminlimez, confiada por una comunidad de miles de usuarios.",
+    "c4d": "Construido sobre la herramienta de c\u00f3digo abierto <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> de leminlimez, confiada por una comunidad de miles de usuarios.",
     "c5t": "iPhone y iPad",
     "c5d": "Funciona en iPhones e iPads compatibles con iOS y iPadOS 17 a 27, con o sin Dynamic Island.",
     "c6t": "Reversible y seguro",
@@ -267,10 +267,10 @@ T["es"] = {
     "s3_d": "Abre PosterBoard dentro de Nugget, selecciona el archivo y pulsa Apply Changes.",
     "s4_t": "Reinicia y disfruta",
     "s4_d": "Tras reiniciar, abre el editor de la pantalla de bloqueo y encuentra tu nuevo fondo en Colecciones o Favoritos.",
-    "install_note": "\u00bfTienes alg\u00fan problema? Lee el <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">tutorial oficial de Nugget Wallpaper</a> o \u00fanete a los canales de la comunidad.",
+    "install_note": "\u00bfTienes alg\u00fan problema? Lee el <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">tutorial oficial de Nugget Wallpaper</a> o \u00fanete a los canales de la comunidad.",
     "gallery_tag": "La biblioteca",
     "gallery_h2": "Explora la galer\u00eda de Tendies Wallpaper",
-    "gallery_p": "Cada fondo tendies de abajo se aloja y descarga en <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Ordena la galer\u00eda por <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">Novedades</a> o <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">Populares</a> para ver las tendencias.",
+    "gallery_p": "Cada fondo tendies de abajo se aloja y descarga en <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Ordena la galer\u00eda por <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">Novedades</a> o <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">Populares</a> para ver las tendencias.",
     "g_t1": "Anime",
     "g_d1": "Evangelion, Sylphiette y m\u00e1s",
     "g_t2": "Deportes y Marvel",
@@ -321,7 +321,7 @@ T["es"] = {
     "foot_pol2": "T\u00e9rminos del servicio",
     "foot_pol3": "Pol\u00edtica DMCA",
     "foot_pol4": "Pol\u00edtica de contenido UGC",
-    "copyright": "Tendies Wallpaper es una p\u00e1gina de presentaci\u00f3n y referidos de la biblioteca curada alojada en <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Los fondos Nugget se aplican con la herramienta de c\u00f3digo abierto Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple, iPhone, iPad e iOS son marcas de Apple Inc. Este sitio no est\u00e1 afiliado a Apple.",
+    "copyright": "Tendies Wallpaper es una p\u00e1gina de presentaci\u00f3n y referidos de la biblioteca curada alojada en <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Los fondos Nugget se aplican con la herramienta de c\u00f3digo abierto Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple, iPhone, iPad e iOS son marcas de Apple Inc. Este sitio no est\u00e1 afiliado a Apple.",
     "title": "Tendies Wallpaper &mdash; Fondos din\u00e1micos iOS para Nugget",
     "desc": "Tendies Wallpaper es el hogar de fondos din\u00e1micos iOS e iPadOS para Nugget. Descubre qu\u00e9 es un archivo .tendies, c\u00f3mo instalar fondos animados sin jailbreak y explora la biblioteca completa en Nugget Wallpaper.",
     "kw": "fondo tendies, archivo tendies, fondo Nugget, fondo din\u00e1mico iOS, fondo PosterBoard, fondo ios 18, fondo ios 27, fondo animado pantalla de bloqueo",
@@ -346,7 +346,7 @@ T["zh"] = {
     "stat3b": "\u5f00\u6e90\u4e14\u793e\u533a\u9a71\u52a8",
     "about_tag": "\u4ec0\u4e48\u662f Tendies Wallpaper\uff1f",
     "about_h2": "\u4e3a iPhone \u548c iPad \u6253\u9020\u7684\u52a8\u6001\u58c1\u7eb8",
-    "about_p": "Tendies Wallpaper \u662f\u4e00\u4e2a\u5feb\u901f\u53d1\u5c55\u7684\u52a8\u6001\u9501\u5c4f\u58c1\u7eb8\u5e93\u54c1\u724c\uff0c\u4e13\u4e3a Nugget \u751f\u6001\u6253\u9020\u3002\u6bcf\u5f20\u58c1\u7eb8\u90fd\u4ee5 <strong>.tendies \u6587\u4ef6</strong> \u5f62\u5f0f\u6253\u5305\uff0c\u8fd9\u662f\u4e00\u79cd PosterBoard \u58c1\u7eb8\u5305\uff0c\u80fd\u628a Apple \u539f\u751f\u9501\u5c4f\u53d8\u6210\u5145\u6ee1\u751f\u673a\u7684\u753b\u5e03\u3002\u5b8c\u6574\u5408\u96c6\u6258\u7ba1\u5728 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper\uff08mwallx.com\uff09</a>\u3002",
+    "about_p": "Tendies Wallpaper \u662f\u4e00\u4e2a\u5feb\u901f\u53d1\u5c55\u7684\u52a8\u6001\u9501\u5c4f\u58c1\u7eb8\u5e93\u54c1\u724c\uff0c\u4e13\u4e3a Nugget \u751f\u6001\u6253\u9020\u3002\u6bcf\u5f20\u58c1\u7eb8\u90fd\u4ee5 <strong>.tendies \u6587\u4ef6</strong> \u5f62\u5f0f\u6253\u5305\uff0c\u8fd9\u662f\u4e00\u79cd PosterBoard \u58c1\u7eb8\u5305\uff0c\u80fd\u628a Apple \u539f\u751f\u9501\u5c4f\u53d8\u6210\u5145\u6ee1\u751f\u673a\u7684\u753b\u5e03\u3002\u5b8c\u6574\u5408\u96c6\u6258\u7ba1\u5728 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper\uff08mwallx.com\uff09</a>\u3002",
     "c1t": "\u771f\u6b63\u52a8\u6001",
     "c1d": "\u5728\u539f\u751f\u9501\u5c4f\u4e0a\u5448\u73b0\u52a8\u611f\u3001\u7eb5\u6df1\u548c\u52a8\u753b\uff0c\u800c\u975e\u9759\u6001\u56fe\u7247\u3002\u6bcf\u5f20 tendies \u58c1\u7eb8\u90fd\u529b\u6c42\u5e26\u6765\u9ad8\u7ea7\u7684\u751f\u52a8\u5c4f\u5e55\u4f53\u9a8c\u3002",
     "c2t": "\u65e0\u9700\u8d8a\u72f1",
@@ -354,7 +354,7 @@ T["zh"] = {
     "c3t": "\u7cbe\u9009\u58c1\u7eb8\u5e93",
     "c3d": "\u52a8\u6f2b\u3001\u6f2b\u753b\u3001\u4f53\u80b2\u3001\u6f2b\u5a01\u3001\u592a\u7a7a\u68a6\u5883\u7b49\uff0c\u6bcf\u5468\u5728 Nugget Wallpaper \u7f51\u7ad9\u4e0a\u66f4\u65b0\u7cbe\u9009\u753b\u5eca\u3002",
     "c4t": "\u7531 Nugget \u9a71\u52a8",
-    "c4d": "\u57fa\u4e8e leminlimez \u7684\u5f00\u6e90\u5de5\u5177 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> \u6784\u5efa\uff0c\u53d7\u5230\u6570\u5343\u540d\u7528\u6237\u793e\u533a\u7684\u4fe1\u4efb\u3002",
+    "c4d": "\u57fa\u4e8e leminlimez \u7684\u5f00\u6e90\u5de5\u5177 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> \u6784\u5efa\uff0c\u53d7\u5230\u6570\u5343\u540d\u7528\u6237\u793e\u533a\u7684\u4fe1\u4efb\u3002",
     "c5t": "iPhone \u4e0e iPad",
     "c5d": "\u517c\u5bb9\u8fd0\u884c iOS \u548c iPadOS 17\u201326 \u7684 iPhone \u4e0e iPad\uff0c\u65e0\u8bba\u662f\u5426\u6709\u7075\u52a8\u5c9b\u3002",
     "c6t": "\u53ef\u9006\u4e14\u5b89\u5168",
@@ -375,10 +375,10 @@ T["zh"] = {
     "s3_d": "\u5728 Nugget \u4e2d\u6253\u5f00 PosterBoard\uff0c\u9009\u62e9\u6587\u4ef6\uff0c\u7136\u540e\u70b9\u51fb\u201c\u5e94\u7528\u66f4\u6539\u201d\u3002",
     "s4_t": "\u91cd\u542f\u5e76\u4eab\u53d7",
     "s4_d": "\u91cd\u542f\u540e\u6253\u5f00\u9501\u5c4f\u7f16\u8f91\u5668\uff0c\u5728\u201c\u5408\u96c6\u201d\u6216\u201c\u6536\u85cf\u201d\u4e2d\u627e\u5230\u4f60\u7684\u65b0\u58c1\u7eb8\u3002",
-    "install_note": "\u9047\u5230\u95ee\u9898\uff1f\u8bf7\u9605\u8bfb<a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper \u5b98\u65b9\u6559\u7a0b</a>\uff0c\u6216\u52a0\u5165\u4e0b\u65b9\u793e\u533a\u9891\u9053\u3002",
+    "install_note": "\u9047\u5230\u95ee\u9898\uff1f\u8bf7\u9605\u8bfb<a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">Nugget Wallpaper \u5b98\u65b9\u6559\u7a0b</a>\uff0c\u6216\u52a0\u5165\u4e0b\u65b9\u793e\u533a\u9891\u9053\u3002",
     "gallery_tag": "\u58c1\u7eb8\u5e93",
     "gallery_h2": "\u6d4f\u89c8 Tendies Wallpaper \u753b\u5eca",
-    "gallery_p": "\u4e0b\u65b9\u7684\u6bcf\u5f20 tendies \u58c1\u7eb8\u90fd\u6258\u7ba1\u5728 <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper\uff08mwallx.com\uff09</a> \u5e76\u53ef\u4e0b\u8f7d\u3002\u53ef\u6309<a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">\u6700\u65b0</a>\u6216<a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">\u70ed\u95e8</a>\u6392\u5e8f\u67e5\u770b\u8d8b\u52bf\u3002",
+    "gallery_p": "\u4e0b\u65b9\u7684\u6bcf\u5f20 tendies \u58c1\u7eb8\u90fd\u6258\u7ba1\u5728 <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper\uff08mwallx.com\uff09</a> \u5e76\u53ef\u4e0b\u8f7d\u3002\u53ef\u6309<a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">\u6700\u65b0</a>\u6216<a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">\u70ed\u95e8</a>\u6392\u5e8f\u67e5\u770b\u8d8b\u52bf\u3002",
     "g_t1": "\u52a8\u6f2b",
     "g_d1": "\u798f\u97f3\u6218\u58eb\u3001Sylphiette \u7b49",
     "g_t2": "\u4f53\u80b2\u4e0e\u6f2b\u5a01",
@@ -428,7 +428,7 @@ T["zh"] = {
     "foot_pol2": "\u670d\u52a1\u6761\u6b3e",
     "foot_pol3": "DMCA \u653f\u7b56",
     "foot_pol4": "UGC \u653f\u7b56",
-    "copyright": "Tendies Wallpaper \u662f\u6258\u7ba1\u4e8e <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper\uff08mwallx.com\uff09</a> \u7cbe\u9009\u58c1\u7eb8\u5e93\u7684\u7b80\u4ecb\u4e0e\u5f15\u6d41\u9875\u9762\u3002Nugget \u58c1\u7eb8\u901a\u8fc7\u5f00\u6e90\u5de5\u5177 Nugget\uff08<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>\uff09\u5e94\u7528\u3002Apple\u3001iPhone\u3001iPad \u548c iOS \u662f Apple Inc. \u7684\u5546\u6807\u3002\u672c\u7f51\u7ad9\u4e0e Apple \u65e0\u5173\u3002",
+    "copyright": "Tendies Wallpaper \u662f\u6258\u7ba1\u4e8e <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper\uff08mwallx.com\uff09</a> \u7cbe\u9009\u58c1\u7eb8\u5e93\u7684\u7b80\u4ecb\u4e0e\u5f15\u6d41\u9875\u9762\u3002Nugget \u58c1\u7eb8\u901a\u8fc7\u5f00\u6e90\u5de5\u5177 Nugget\uff08<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>\uff09\u5e94\u7528\u3002Apple\u3001iPhone\u3001iPad \u548c iOS \u662f Apple Inc. \u7684\u5546\u6807\u3002\u672c\u7f51\u7ad9\u4e0e Apple \u65e0\u5173\u3002",
     "title": "Tendies Wallpaper &mdash; \u4e13\u4e3a Nugget \u6253\u9020\u7684 iOS \u52a8\u6001\u58c1\u7eb8",
     "desc": "Tendies Wallpaper \u662f\u4e13\u4e3a Nugget \u6253\u9020\u7684 iOS \u4e0e iPadOS \u52a8\u6001\u58c1\u7eb8\u4e4b\u5bb6\u3002\u4e86\u89e3 .tendies \u6587\u4ef6\u662f\u4ec0\u4e48\u3001\u5982\u4f55\u65e0\u9700\u8d8a\u72f1\u5b89\u88c5\u52a8\u753b\u9501\u5c4f\u58c1\u7eb8\uff0c\u5e76\u5728 Nugget Wallpaper \u6d4f\u89c8\u5b8c\u6574\u58c1\u7eb8\u5e93\u3002",
     "kw": "tendies \u58c1\u7eb8, tendies \u6587\u4ef6, Nugget \u58c1\u7eb8, iOS \u52a8\u6001\u58c1\u7eb8, PosterBoard \u58c1\u7eb8, ios 18 \u58c1\u7eb8, ios 27 \u58c1\u7eb8, \u52a8\u753b\u9501\u5c4f\u58c1\u7eb8",
@@ -453,7 +453,7 @@ T["hi"] = {
     "stat3b": "\u0913\u092a\u0928-\u0938\u094b\u0930\u094d\u0938 \u0914\u0930 \u0915\u092e\u094d\u092f\u0942\u0928\u093f\u091f\u0940 \u091a\u093e\u0932\u093f\u0924",
     "about_tag": "Tendies Wallpaper \u0915\u094d\u092f\u093e \u0939\u0948?",
     "about_h2": "iPhone \u0914\u0930 iPad \u0915\u0947 \u0932\u093f\u090f \u0938\u0939\u0940 \u0924\u0930\u0940\u0915\u0947 \u0938\u0947 \u092c\u0928\u093e\u090f \u0917\u090f \u090f\u0928\u093f\u092e\u0947\u091f\u0947\u0921 \u0935\u0949\u0932\u092a\u0947\u092a\u0930",
-    "about_p": "Tendies Wallpaper Nugget \u0907\u0915\u094b\u0938\u093f\u0938\u094d\u091f\u092e \u0915\u0947 \u0932\u093f\u090f \u092c\u0928\u0947 \u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915 \u0932\u0949\u0915-\u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u0935\u0949\u0932\u092a\u0947\u092a\u0930\u094b\u0902 \u0915\u0940 \u092c\u095d\u0924\u0940 \u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940 \u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u093e \u092c\u094d\u0930\u093e\u0902\u0921 \u0939\u0948\u0964 \u0939\u0930 \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u090f\u0915 <strong>.tendies \u092b\u093c\u093e\u0907\u0932</strong> \u0915\u0947 \u0930\u0942\u092a \u092e\u0947\u0902 \u092a\u0948\u0915 \u0915\u093f\u092f\u093e \u091c\u093e\u0924\u093e \u0939\u0948 &mdash; \u090f\u0915 PosterBoard \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u092c\u0902\u0921\u0932 \u091c\u094b Apple \u0915\u0947 \u0928\u0947\u091f\u093f\u0935 \u0932\u0949\u0915 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u0915\u094b \u090f\u0915 \u091c\u0940\u0935\u093f\u0924 \u0915\u0948\u0928\u0935\u093e\u0938 \u092e\u0947\u0902 \u092c\u0926\u0932 \u0926\u0947\u0924\u093e \u0939\u0948\u0964 \u092a\u0942\u0930\u093e \u0938\u0902\u0917\u094d\u0930\u0939 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> \u092a\u0930 \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u0948\u0964",
+    "about_p": "Tendies Wallpaper Nugget \u0907\u0915\u094b\u0938\u093f\u0938\u094d\u091f\u092e \u0915\u0947 \u0932\u093f\u090f \u092c\u0928\u0947 \u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915 \u0932\u0949\u0915-\u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u0935\u0949\u0932\u092a\u0947\u092a\u0930\u094b\u0902 \u0915\u0940 \u092c\u095d\u0924\u0940 \u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940 \u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u093e \u092c\u094d\u0930\u093e\u0902\u0921 \u0939\u0948\u0964 \u0939\u0930 \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u090f\u0915 <strong>.tendies \u092b\u093c\u093e\u0907\u0932</strong> \u0915\u0947 \u0930\u0942\u092a \u092e\u0947\u0902 \u092a\u0948\u0915 \u0915\u093f\u092f\u093e \u091c\u093e\u0924\u093e \u0939\u0948 &mdash; \u090f\u0915 PosterBoard \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u092c\u0902\u0921\u0932 \u091c\u094b Apple \u0915\u0947 \u0928\u0947\u091f\u093f\u0935 \u0932\u0949\u0915 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u0915\u094b \u090f\u0915 \u091c\u0940\u0935\u093f\u0924 \u0915\u0948\u0928\u0935\u093e\u0938 \u092e\u0947\u0902 \u092c\u0926\u0932 \u0926\u0947\u0924\u093e \u0939\u0948\u0964 \u092a\u0942\u0930\u093e \u0938\u0902\u0917\u094d\u0930\u0939 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> \u092a\u0930 \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u0948\u0964",
     "c1t": "\u0935\u093e\u0915\u0908 \u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915",
     "c1d": "\u0928\u0947\u091f\u093f\u0935 \u0932\u0949\u0915 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u092a\u0930 \u092e\u094b\u0936\u0928, \u0917\u0939\u0930\u093e\u0908 \u0914\u0930 \u090f\u0928\u093f\u092e\u0947\u0936\u0928 &mdash; \u0915\u094b\u0908 \u0938\u094d\u0925\u093f\u0930 \u091b\u0935\u093f \u0928\u0939\u0940\u0902\u0964 \u0939\u0930 tendies \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u092a\u094d\u0930\u0940\u092e\u093f\u092f\u092e \u0932\u093e\u0907\u0935 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u091c\u0948\u0938\u093e \u0905\u0928\u0941\u092d\u0935 \u0926\u0947\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0924\u0948\u092f\u093e\u0930 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948\u0964",
     "c2t": "\u0915\u094b\u0908 \u091c\u0947\u0932\u092c\u094d\u0930\u0947\u0915 \u0928\u0939\u0940\u0902",
@@ -461,7 +461,7 @@ T["hi"] = {
     "c3t": "\u091a\u0941\u0928\u093f\u0902\u0926\u093e \u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940",
     "c3d": "\u090f\u0928\u093f\u092e\u0947, \u092e\u0902\u0917\u093e, \u0938\u094d\u092a\u094b\u0930\u094d\u091f\u094d\u0938, Marvel, \u0938\u094d\u092a\u0947\u0938 \u0921\u094d\u0930\u0940\u092e\u0938\u094d\u0915\u0947\u092a \u0914\u0930 \u092c\u0939\u0941\u0924 \u0915\u0941\u091b &mdash; Nugget Wallpaper \u0938\u093e\u0907\u091f \u092a\u0930 \u0939\u0930 \u0939\u092b\u094d\u0924\u0947 \u0905\u092a\u0921\u0947\u091f \u0939\u094b\u0928\u0947 \u0935\u093e\u0932\u0940 \u091a\u0941\u0928\u093f\u0902\u0926\u093e \u0917\u0948\u0932\u0930\u0940\u0964",
     "c4t": "Nugget \u0926\u094d\u0935\u093e\u0930\u093e \u0938\u0902\u091a\u093e\u0932\u093f\u0924",
-    "c4d": "leminlimez \u0915\u0947 \u0913\u092a\u0928-\u0938\u094b\u0930\u094d\u0938 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget \u091f\u0942\u0932</a> \u092a\u0930 \u0906\u0927\u093e\u0930\u093f\u0924, \u091c\u093f\u0938 \u092a\u0930 \u0939\u091c\u093e\u0930\u094b\u0902 \u0909\u092a\u092f\u094b\u0917\u0915\u0930\u094d\u0924\u093e\u0913\u0902 \u0915\u0940 \u0915\u092e\u094d\u092f\u0942\u0928\u093f\u091f\u0940 \u092d\u0930\u094b\u0938\u093e \u0915\u0930\u0924\u0940 \u0939\u0948\u0964",
+    "c4d": "leminlimez \u0915\u0947 \u0913\u092a\u0928-\u0938\u094b\u0930\u094d\u0938 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget \u091f\u0942\u0932</a> \u092a\u0930 \u0906\u0927\u093e\u0930\u093f\u0924, \u091c\u093f\u0938 \u092a\u0930 \u0939\u091c\u093e\u0930\u094b\u0902 \u0909\u092a\u092f\u094b\u0917\u0915\u0930\u094d\u0924\u093e\u0913\u0902 \u0915\u0940 \u0915\u092e\u094d\u092f\u0942\u0928\u093f\u091f\u0940 \u092d\u0930\u094b\u0938\u093e \u0915\u0930\u0924\u0940 \u0939\u0948\u0964",
     "c5t": "iPhone \u0914\u0930 iPad",
     "c5d": "iOS \u0914\u0930 iPadOS 17-27 \u091a\u0932\u093e\u0928\u0947 \u0935\u093e\u0932\u0947 \u0938\u0902\u0917\u0924 iPhone \u0914\u0930 iPad \u092a\u0930 \u0915\u093e\u092e \u0915\u0930\u0924\u093e \u0939\u0948 &mdash; Dynamic Island \u0915\u0947 \u0938\u093e\u0925 \u092f\u093e \u092c\u093f\u0928\u093e\u0964",
     "c6t": "\u0930\u093f\u0935\u0930\u094d\u0938\u093f\u092c\u0932 \u0914\u0930 \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924",
@@ -482,10 +482,10 @@ T["hi"] = {
     "s3_d": "Nugget \u092e\u0947\u0902 PosterBoard \u0916\u094b\u0932\u0947\u0902, \u092b\u093c\u093e\u0907\u0932 \u091a\u0941\u0928\u0947\u0902, \u092b\u093f\u0930 Apply Changes \u0926\u092c\u093e\u090f\u0902\u0964",
     "s4_t": "\u0930\u0940\u092c\u0942\u091f \u0915\u0930\u0947\u0902 \u0914\u0930 \u092e\u091c\u093c\u0947 \u0915\u0930\u0947\u0902",
     "s4_d": "\u0930\u0940\u092c\u0942\u091f \u0915\u0947 \u092c\u093e\u0926 \u0932\u0949\u0915-\u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u090f\u0921\u093f\u091f\u0930 \u0916\u094b\u0932\u0947\u0902 \u0914\u0930 Collections \u092f\u093e Favorites \u092e\u0947\u0902 \u0905\u092a\u0928\u093e \u0928\u092f\u093e \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u092a\u093e\u090f\u0902\u0964",
-    "install_note": "\u0915\u094b\u0908 \u0938\u092e\u0938\u094d\u092f\u093e? <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper \u0915\u093e \u0906\u0927\u093f\u0915\u093e\u0930\u093f\u0915 \u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932</a> \u092a\u095d\u0947\u0902 \u092f\u093e \u0928\u0940\u091a\u0947 \u0926\u093f\u090f \u0917\u090f \u0915\u092e\u094d\u092f\u0942\u0928\u093f\u091f\u0940 \u091a\u0948\u0928\u0932\u094d\u0938 \u0938\u0947 \u091c\u0941\u0921\u093c\u0947\u0902\u0964",
+    "install_note": "\u0915\u094b\u0908 \u0938\u092e\u0938\u094d\u092f\u093e? <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">Nugget Wallpaper \u0915\u093e \u0906\u0927\u093f\u0915\u093e\u0930\u093f\u0915 \u091f\u094d\u092f\u0942\u091f\u094b\u0930\u093f\u092f\u0932</a> \u092a\u095d\u0947\u0902 \u092f\u093e \u0928\u0940\u091a\u0947 \u0926\u093f\u090f \u0917\u090f \u0915\u092e\u094d\u092f\u0942\u0928\u093f\u091f\u0940 \u091a\u0948\u0928\u0932\u094d\u0938 \u0938\u0947 \u091c\u0941\u0921\u093c\u0947\u0902\u0964",
     "gallery_tag": "\u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940",
     "gallery_h2": "Tendies Wallpaper \u0917\u0948\u0932\u0930\u0940 \u0926\u0947\u0916\u0947\u0902",
-    "gallery_p": "\u0928\u0940\u091a\u0947 \u0926\u093f\u090f \u0917\u090f \u0939\u0930 tendies \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0915\u094b <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> \u092a\u0930 \u0939\u094b\u0938\u094d\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948 \u0914\u0930 \u0935\u0939\u093e\u0902 \u0938\u0947 \u0921\u093e\u0909\u0928\u0932\u094b\u0921 \u0915\u093f\u092f\u093e \u091c\u093e \u0938\u0915\u0924\u093e \u0939\u0948\u0964 \u091f\u094d\u0930\u0947\u0902\u0921\u093f\u0902\u0917 \u0926\u0947\u0916\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0917\u0948\u0932\u0930\u0940 \u0915\u094b <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">Latest</a> \u092f\u093e <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">Hot</a> \u0915\u0947 \u0939\u093f\u0938\u093e\u092c \u0938\u0947 \u0938\u094b\u0930\u094d\u091f \u0915\u0930\u0947\u0902\u0964",
+    "gallery_p": "\u0928\u0940\u091a\u0947 \u0926\u093f\u090f \u0917\u090f \u0939\u0930 tendies \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0915\u094b <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> \u092a\u0930 \u0939\u094b\u0938\u094d\u091f \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0939\u0948 \u0914\u0930 \u0935\u0939\u093e\u0902 \u0938\u0947 \u0921\u093e\u0909\u0928\u0932\u094b\u0921 \u0915\u093f\u092f\u093e \u091c\u093e \u0938\u0915\u0924\u093e \u0939\u0948\u0964 \u091f\u094d\u0930\u0947\u0902\u0921\u093f\u0902\u0917 \u0926\u0947\u0916\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0917\u0948\u0932\u0930\u0940 \u0915\u094b <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">Latest</a> \u092f\u093e <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">Hot</a> \u0915\u0947 \u0939\u093f\u0938\u093e\u092c \u0938\u0947 \u0938\u094b\u0930\u094d\u091f \u0915\u0930\u0947\u0902\u0964",
     "g_t1": "\u090f\u0928\u093f\u092e\u0947",
     "g_d1": "Evangelion, Sylphiette \u0914\u0930 \u0905\u0928\u094d\u092f",
     "g_t2": "\u0938\u094d\u092a\u094b\u0930\u094d\u091f\u094d\u0938 \u0914\u0930 Marvel",
@@ -539,7 +539,7 @@ T["hi"] = {
     "foot_pol2": "\u0928\u093f\u092f\u092e \u0914\u0930 \u0936\u0930\u094d\u0924\u0947\u0902",
     "foot_pol3": "DMCA \u092a\u0949\u0932\u093f\u0938\u0940",
     "foot_pol4": "UGC \u092a\u0949\u0932\u093f\u0938\u0940",
-    "copyright": "Tendies Wallpaper, <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> \u092a\u0930 \u0939\u094b\u0938\u094d\u091f \u0915\u0940 \u0917\u0908 \u091a\u0941\u0928\u093f\u0902\u0926\u093e \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940 \u0915\u093e \u092a\u0930\u093f\u091a\u092f \u0914\u0930 \u0930\u0947\u092b\u093c\u0930\u0932 \u092a\u0947\u091c \u0939\u0948\u0964 Nugget \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0913\u092a\u0928-\u0938\u094b\u0930\u094d\u0938 Nugget \u091f\u0942\u0932 (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>) \u0938\u0947 \u0932\u0917\u093e\u090f \u091c\u093e\u0924\u0947 \u0939\u0948\u0902\u0964 Apple, iPhone, iPad \u0914\u0930 iOS Apple Inc. \u0915\u0947 \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0902\u0964 \u092f\u0939 \u0938\u093e\u0907\u091f Apple \u0938\u0947 \u0938\u0902\u092c\u0926\u094d\u0927 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964",
+    "copyright": "Tendies Wallpaper, <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> \u092a\u0930 \u0939\u094b\u0938\u094d\u091f \u0915\u0940 \u0917\u0908 \u091a\u0941\u0928\u093f\u0902\u0926\u093e \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940 \u0915\u093e \u092a\u0930\u093f\u091a\u092f \u0914\u0930 \u0930\u0947\u092b\u093c\u0930\u0932 \u092a\u0947\u091c \u0939\u0948\u0964 Nugget \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0913\u092a\u0928-\u0938\u094b\u0930\u094d\u0938 Nugget \u091f\u0942\u0932 (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>) \u0938\u0947 \u0932\u0917\u093e\u090f \u091c\u093e\u0924\u0947 \u0939\u0948\u0902\u0964 Apple, iPhone, iPad \u0914\u0930 iOS Apple Inc. \u0915\u0947 \u091f\u094d\u0930\u0947\u0921\u092e\u093e\u0930\u094d\u0915 \u0939\u0948\u0902\u0964 \u092f\u0939 \u0938\u093e\u0907\u091f Apple \u0938\u0947 \u0938\u0902\u092c\u0926\u094d\u0927 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964",
     "title": "Tendies Wallpaper &mdash; Nugget \u0915\u0947 \u0932\u093f\u090f iOS \u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915 \u0935\u0949\u0932\u092a\u0947\u092a\u0930",
     "desc": "Tendies Wallpaper, Nugget \u0915\u0947 \u0932\u093f\u090f \u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915 iOS \u0914\u0930 iPadOS \u0935\u0949\u0932\u092a\u0947\u092a\u0930\u094b\u0902 \u0915\u093e \u0939\u094b\u092e \u0939\u0948\u0964 \u091c\u093e\u0928\u0947\u0902 .tendies \u092b\u093c\u093e\u0907\u0932 \u0915\u094d\u092f\u093e \u0939\u0948, \u092c\u093f\u0928\u093e \u091c\u0947\u0932\u092c\u094d\u0930\u0947\u0915 \u0915\u0947 \u090f\u0928\u093f\u092e\u0947\u091f\u0947\u0921 \u0932\u0949\u0915-\u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u0935\u0949\u0932\u092a\u0947\u092a\u0930 \u0915\u0948\u0938\u0947 \u0907\u0902\u0938\u094d\u091f\u0949\u0932 \u0915\u0930\u0947\u0902, \u0914\u0930 Nugget Wallpaper \u092a\u0930 \u092a\u0942\u0930\u0940 \u0932\u093e\u0907\u092c\u094d\u0930\u0947\u0930\u0940 \u0926\u0947\u0916\u0947\u0902\u0964",
     "kw": "tendies \u0935\u0949\u0932\u092a\u0947\u092a\u0930, tendies \u092b\u093c\u093e\u0907\u0932, Nugget \u0935\u0949\u0932\u092a\u0947\u092a\u0930, iOS \u0921\u093e\u092f\u0928\u093e\u092e\u093f\u0915 \u0935\u0949\u0932\u092a\u0947\u092a\u0930, PosterBoard \u0935\u0949\u0932\u092a\u0947\u092a\u0930, ios 18 \u0935\u0949\u0932\u092a\u0947\u092a\u0930, ios 27 \u0935\u0949\u0932\u092a\u0947\u092a\u0930, \u090f\u0928\u093f\u092e\u0947\u091f\u0947\u0921 \u0932\u0949\u0915 \u0938\u094d\u0915\u094d\u0930\u0940\u0928 \u0935\u0949\u0932\u092a\u0947\u092a\u0930",
@@ -564,7 +564,7 @@ T["fr"] = {
     "stat3b": "Open source et communautaire",
     "about_tag": "Qu'est-ce que Tendies Wallpaper ?",
     "about_h2": "Des fonds d'\u00e9cran anim\u00e9s pour iPhone et iPad, bien faits",
-    "about_p": "Tendies Wallpaper est la marque derri\u00e8re une biblioth\u00e8que grandissante de fonds d'\u00e9cran dynamiques pour l'\u00e9cran de verrouillage, pens\u00e9e pour l'\u00e9cosyst\u00e8me Nugget. Chaque fond d'\u00e9cran est emball\u00e9 sous forme de <strong>fichier .tendies</strong> &mdash; un bundle PosterBoard qui transforme l'\u00e9cran de verrouillage natif d'Apple en une toile vivante. La collection compl\u00e8te est h\u00e9berg\u00e9e sur <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "Tendies Wallpaper est la marque derri\u00e8re une biblioth\u00e8que grandissante de fonds d'\u00e9cran dynamiques pour l'\u00e9cran de verrouillage, pens\u00e9e pour l'\u00e9cosyst\u00e8me Nugget. Chaque fond d'\u00e9cran est emball\u00e9 sous forme de <strong>fichier .tendies</strong> &mdash; un bundle PosterBoard qui transforme l'\u00e9cran de verrouillage natif d'Apple en une toile vivante. La collection compl\u00e8te est h\u00e9berg\u00e9e sur <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "Vraiment dynamique",
     "c1d": "Mouvement, profondeur et animation sur l'\u00e9cran de verrouillage natif, et non une image statique. Chaque fond tendies est con\u00e7u pour offrir une exp\u00e9rience d'\u00e9cran vivante premium.",
     "c2t": "Sans jailbreak",
@@ -572,7 +572,7 @@ T["fr"] = {
     "c3t": "Biblioth\u00e8que s\u00e9lectionn\u00e9e",
     "c3d": "Anime, manga, sport, Marvel, r\u00eaves spatiaux et plus encore, une galerie soigneusement choisie, mise \u00e0 jour chaque semaine sur le site de Nugget Wallpaper.",
     "c4t": "Propuls\u00e9 par Nugget",
-    "c4d": "Construit sur l'outil open source <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> de leminlimez, adopt\u00e9 par une communaut\u00e9 de milliers d'utilisateurs.",
+    "c4d": "Construit sur l'outil open source <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> de leminlimez, adopt\u00e9 par une communaut\u00e9 de milliers d'utilisateurs.",
     "c5t": "iPhone et iPad",
     "c5d": "Fonctionne sur les iPhone et iPad compatibles sous iOS et iPadOS 17 \u00e0 27, avec ou sans Dynamic Island.",
     "c6t": "R\u00e9versible et s\u00fbr",
@@ -593,10 +593,10 @@ T["fr"] = {
     "s3_d": "Ouvrez PosterBoard dans Nugget, s\u00e9lectionnez le fichier, puis cliquez sur Apply Changes.",
     "s4_t": "Red\u00e9marrez et profitez",
     "s4_d": "Apr\u00e8s le red\u00e9marrage, ouvrez l'\u00e9diteur d'\u00e9cran de verrouillage et retrouvez votre fond dans Collections ou Favoris.",
-    "install_note": "Un probl\u00e8me ? Lisez le <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">tutoriel officiel de Nugget Wallpaper</a> ou rejoignez les canaux communautaires ci-dessous.",
+    "install_note": "Un probl\u00e8me ? Lisez le <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">tutoriel officiel de Nugget Wallpaper</a> ou rejoignez les canaux communautaires ci-dessous.",
     "gallery_tag": "La biblioth\u00e8que",
     "gallery_h2": "Parcourir la galerie Tendies Wallpaper",
-    "gallery_p": "Chaque fond tendies ci-dessous est h\u00e9berg\u00e9 et t\u00e9l\u00e9chargeable sur <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Triez la galerie par <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">R\u00e9cent</a> ou <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">Populaire</a> pour voir les tendances.",
+    "gallery_p": "Chaque fond tendies ci-dessous est h\u00e9berg\u00e9 et t\u00e9l\u00e9chargeable sur <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Triez la galerie par <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">R\u00e9cent</a> ou <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">Populaire</a> pour voir les tendances.",
     "g_t1": "Anime",
     "g_d1": "Evangelion, Sylphiette et plus",
     "g_t2": "Sport et Marvel",
@@ -651,7 +651,7 @@ T["fr"] = {
     "foot_pol2": "Conditions d'utilisation",
     "foot_pol3": "Politique DMCA",
     "foot_pol4": "Politique UGC",
-    "copyright": "Tendies Wallpaper est une page de pr\u00e9sentation et de r\u00e9f\u00e9rences de la biblioth\u00e8que h\u00e9berg\u00e9e sur <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Les fonds Nugget sont appliqu\u00e9s via l'outil open source Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple, iPhone, iPad et iOS sont des marques d'Apple Inc. Ce site n'est pas affili\u00e9 \u00e0 Apple.",
+    "copyright": "Tendies Wallpaper est une page de pr\u00e9sentation et de r\u00e9f\u00e9rences de la biblioth\u00e8que h\u00e9berg\u00e9e sur <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Les fonds Nugget sont appliqu\u00e9s via l'outil open source Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple, iPhone, iPad et iOS sont des marques d'Apple Inc. Ce site n'est pas affili\u00e9 \u00e0 Apple.",
     "title": "Tendies Wallpaper &mdash; Fonds d'\u00e9cran dynamiques iOS pour Nugget",
     "desc": "Tendies Wallpaper est la maison des fonds d'\u00e9cran dynamiques iOS et iPadOS pour Nugget. D\u00e9couvrez ce qu'est un fichier .tendies, comment installer des fonds anim\u00e9s sans jailbreak et parcourez la biblioth\u00e8que compl\u00e8te sur Nugget Wallpaper.",
     "kw": "fond tendies, fichier tendies, fond Nugget, fond dynamique iOS, fond PosterBoard, fond iOS 18, fond iOS 27, fond anim\u00e9 \u00e9cran de verrouillage",
@@ -676,7 +676,7 @@ T["ar"] = {
     "stat3b": "\u0645\u0641\u062a\u0648\u062d \u0627\u0644\u0645\u0635\u062f\u0631 \u0648\u0628\u0631\u0639\u0627\u064a\u0629 \u0627\u0644\u0645\u062c\u062a\u0645\u0639",
     "about_tag": "\u0645\u0627 \u0647\u064a Tendies Wallpaper\u061f",
     "about_h2": "\u062e\u0644\u0641\u064a\u0627\u062a \u0645\u062a\u062d\u0631\u0643\u0629 \u0644\u0622\u064a\u0641\u0648\u0646 \u0648\u0622\u064a\u0628\u0627\u062f\u060c \u0645\u064f\u062a\u0642\u0646\u0629 \u0627\u0644\u0635\u0646\u0639",
-    "about_p": "Tendies Wallpaper \u0647\u064a \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0644\u0641 \u0645\u0643\u062a\u0628\u0629 \u0645\u062a\u0646\u0627\u0645\u064a\u0629 \u0645\u0646 \u062e\u0644\u0641\u064a\u0627\u062a \u0634\u0627\u0634\u0629 \u0627\u0644\u0642\u0641\u0644 \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a\u0629 \u0627\u0644\u0645\u062e\u0635\u0635\u0629 \u0644\u0646\u0638\u0627\u0645 Nugget \u0627\u0644\u0628\u064a\u0626\u064a. \u062a\u064f\u063a\u0644\u0651\u0641 \u0643\u0644 \u062e\u0644\u0641\u064a\u0629 \u0643\u0645\u0644\u0641 <strong>.tendies</strong> &mdash; \u062d\u0632\u0645\u0629 \u062e\u0644\u0641\u064a\u0627\u062a PosterBoard \u062a\u062d\u0648\u0651\u0644 \u0634\u0627\u0634\u0629 \u0642\u0641\u0644 \u0622\u0628\u0644 \u0627\u0644\u0623\u0635\u0644\u064a\u0629 \u0625\u0644\u0649 \u0644\u0648\u062d\u0629 \u0646\u0627\u0628\u0636\u0629 \u0628\u0627\u0644\u062d\u064a\u0627\u0629. \u062a\u064f\u0633\u062a\u0636\u0627\u0641 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0639\u0644\u0649 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "Tendies Wallpaper \u0647\u064a \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0644\u0641 \u0645\u0643\u062a\u0628\u0629 \u0645\u062a\u0646\u0627\u0645\u064a\u0629 \u0645\u0646 \u062e\u0644\u0641\u064a\u0627\u062a \u0634\u0627\u0634\u0629 \u0627\u0644\u0642\u0641\u0644 \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a\u0629 \u0627\u0644\u0645\u062e\u0635\u0635\u0629 \u0644\u0646\u0638\u0627\u0645 Nugget \u0627\u0644\u0628\u064a\u0626\u064a. \u062a\u064f\u063a\u0644\u0651\u0641 \u0643\u0644 \u062e\u0644\u0641\u064a\u0629 \u0643\u0645\u0644\u0641 <strong>.tendies</strong> &mdash; \u062d\u0632\u0645\u0629 \u062e\u0644\u0641\u064a\u0627\u062a PosterBoard \u062a\u062d\u0648\u0651\u0644 \u0634\u0627\u0634\u0629 \u0642\u0641\u0644 \u0622\u0628\u0644 \u0627\u0644\u0623\u0635\u0644\u064a\u0629 \u0625\u0644\u0649 \u0644\u0648\u062d\u0629 \u0646\u0627\u0628\u0636\u0629 \u0628\u0627\u0644\u062d\u064a\u0627\u0629. \u062a\u064f\u0633\u062a\u0636\u0627\u0641 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0639\u0644\u0649 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a\u0629 \u0628\u0627\u0644\u0643\u0627\u0645\u0644",
     "c1d": "\u062d\u0631\u0643\u0629 \u0648\u0639\u0645\u0642 \u0648\u0623\u0646\u064a\u0645\u064a\u0634\u0646 \u0639\u0644\u0649 \u0634\u0627\u0634\u0629 \u0627\u0644\u0642\u0641\u0644 \u0627\u0644\u0623\u0635\u0644\u064a\u0629\u060c \u0648\u0644\u064a\u0633 \u0635\u0648\u0631\u0629 \u062b\u0627\u0628\u062a\u0629. \u0635\u064f\u0645\u0651\u0645\u062a \u0643\u0644 \u062e\u0644\u0641\u064a\u0629 tendies \u0644\u062a\u0645\u0646\u062d\u0643 \u0625\u062d\u0633\u0627\u0633\u0627\u064b \u0628\u0634\u0627\u0634\u0629 \u062d\u064a\u0651\u0629 \u0641\u0627\u062e\u0631\u0629.",
     "c2t": "\u062f\u0648\u0646 \u062c\u064a\u0644\u0628\u0631\u064a\u0643",
@@ -684,7 +684,7 @@ T["ar"] = {
     "c3t": "\u0645\u0643\u062a\u0628\u0629 \u0645\u062e\u062a\u0627\u0631\u0629",
     "c3d": "\u0623\u0646\u064a\u0645\u064a\u060c \u0645\u0627\u0646\u062c\u0627\u060c \u0631\u064a\u0627\u0636\u0629\u060c \u0645\u0627\u0631\u0641\u0644\u060c \u0639\u0648\u0627\u0644\u0645 \u0641\u0636\u0627\u0626\u064a\u0629 \u062d\u0627\u0644\u0645\u0629 \u0648\u0627\u0644\u0645\u0632\u064a\u062f: \u0645\u0639\u0631\u0636 \u0645\u0646\u062a\u0642\u0649 \u064a\u064f\u062d\u062f\u0651\u062b \u0623\u0633\u0628\u0648\u0639\u064a\u0627\u064b \u0639\u0644\u0649 \u0645\u0648\u0642\u0639 Nugget Wallpaper.",
     "c4t": "\u0645\u062f\u0639\u0648\u0645 \u0645\u0646 Nugget",
-    "c4d": "\u0645\u0628\u0646\u064a \u0639\u0644\u0649 \u0623\u062f\u0627\u0629 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> \u0645\u0641\u062a\u0648\u062d\u0629 \u0627\u0644\u0645\u0635\u062f\u0631 \u0645\u0646 leminlimez\u060c \u0648\u062a\u062b\u0642 \u0628\u0647\u0627 \u0645\u062c\u062a\u0645\u0639\u0627\u062a \u062a\u0636\u0645 \u0622\u0644\u0627\u0641 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645\u064a\u0646.",
+    "c4d": "\u0645\u0628\u0646\u064a \u0639\u0644\u0649 \u0623\u062f\u0627\u0629 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> \u0645\u0641\u062a\u0648\u062d\u0629 \u0627\u0644\u0645\u0635\u062f\u0631 \u0645\u0646 leminlimez\u060c \u0648\u062a\u062b\u0642 \u0628\u0647\u0627 \u0645\u062c\u062a\u0645\u0639\u0627\u062a \u062a\u0636\u0645 \u0622\u0644\u0627\u0641 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645\u064a\u0646.",
     "c5t": "\u0622\u064a\u0641\u0648\u0646 \u0648\u0622\u064a\u0628\u0627\u062f",
     "c5d": "\u064a\u0639\u0645\u0644 \u0639\u0644\u0649 \u0623\u062c\u0647\u0632\u0629 \u0622\u064a\u0641\u0648\u0646 \u0648\u0622\u064a\u0628\u0627\u062f \u0627\u0644\u0645\u062a\u0648\u0627\u0641\u0642\u0629 \u0627\u0644\u062a\u064a \u062a\u0634\u063a\u0651\u0644 iOS \u0648 iPadOS \u0645\u0646 17 \u0625\u0644\u0649 27\u060c \u0645\u0639 \u0623\u0648 \u0628\u062f\u0648\u0646 Dynamic Island.",
     "c6t": "\u0639\u0643\u0633\u064a \u0648\u0622\u0645\u0646",
@@ -705,10 +705,10 @@ T["ar"] = {
     "s3_d": "\u0627\u0641\u062a\u062d PosterBoard \u062f\u0627\u062e\u0644 Nugget\u060c \u0648\u0627\u062e\u062a\u0631 \u0627\u0644\u0645\u0644\u0641\u060c \u062b\u0645 \u0627\u0636\u063a\u0637 Apply Changes.",
     "s4_t": "\u0623\u0639\u062f \u0627\u0644\u062a\u0634\u063a\u064a\u0644 \u0648\u0627\u0633\u062a\u0645\u062a\u0639",
     "s4_d": "\u0628\u0639\u062f \u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u062a\u0634\u063a\u064a\u0644 \u0627\u0641\u062a\u062d \u0645\u062d\u0631\u0631 \u0634\u0627\u0634\u0629 \u0627\u0644\u0642\u0641\u0644 \u0648\u0633\u062a\u062c\u062f \u062e\u0644\u0641\u064a\u062a\u0643 \u0627\u0644\u062c\u062f\u064a\u062f\u0629 \u0636\u0645\u0646 Collections \u0623\u0648 Favorites.",
-    "install_note": "\u062a\u0648\u0627\u062c\u0647 \u0645\u0634\u0643\u0644\u0629\u061f \u0627\u0642\u0631\u0623 <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">\u062f\u0644\u064a\u0644 Nugget Wallpaper \u0627\u0644\u0631\u0633\u0645\u064a</a> \u0623\u0648 \u0627\u0646\u0636\u0645 \u0625\u0644\u0649 \u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u062c\u062a\u0645\u0639 \u0623\u062f\u0646\u0627\u0647.",
+    "install_note": "\u062a\u0648\u0627\u062c\u0647 \u0645\u0634\u0643\u0644\u0629\u061f \u0627\u0642\u0631\u0623 <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">\u062f\u0644\u064a\u0644 Nugget Wallpaper \u0627\u0644\u0631\u0633\u0645\u064a</a> \u0623\u0648 \u0627\u0646\u0636\u0645 \u0625\u0644\u0649 \u0642\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u062c\u062a\u0645\u0639 \u0623\u062f\u0646\u0627\u0647.",
     "gallery_tag": "\u0627\u0644\u0645\u0643\u062a\u0628\u0629",
     "gallery_h2": "\u062a\u0635\u0641\u062d \u0645\u0639\u0631\u0636 Tendies Wallpaper",
-    "gallery_p": "\u0643\u0644 \u062e\u0644\u0641\u064a\u0629 tendies \u0623\u062f\u0646\u0627\u0647 \u0645\u064f\u0633\u062a\u0636\u0627\u0641\u0629 \u0648\u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062a\u0646\u0632\u064a\u0644 \u0639\u0644\u0649 <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. \u0631\u062a\u0651\u0628 \u0627\u0644\u0645\u0639\u0631\u0636 \u062d\u0633\u0628 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">\u0627\u0644\u0623\u062d\u062f\u062b</a> \u0623\u0648 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">\u0627\u0644\u0623\u0643\u062b\u0631 \u0631\u0648\u0627\u062c\u0627\u064b</a> \u0644\u0645\u0634\u0627\u0647\u062f\u0629 \u0627\u0644\u0627\u062a\u062c\u0627\u0647\u0627\u062a.",
+    "gallery_p": "\u0643\u0644 \u062e\u0644\u0641\u064a\u0629 tendies \u0623\u062f\u0646\u0627\u0647 \u0645\u064f\u0633\u062a\u0636\u0627\u0641\u0629 \u0648\u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062a\u0646\u0632\u064a\u0644 \u0639\u0644\u0649 <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. \u0631\u062a\u0651\u0628 \u0627\u0644\u0645\u0639\u0631\u0636 \u062d\u0633\u0628 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">\u0627\u0644\u0623\u062d\u062f\u062b</a> \u0623\u0648 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">\u0627\u0644\u0623\u0643\u062b\u0631 \u0631\u0648\u0627\u062c\u0627\u064b</a> \u0644\u0645\u0634\u0627\u0647\u062f\u0629 \u0627\u0644\u0627\u062a\u062c\u0627\u0647\u0627\u062a.",
     "g_t1": "\u0623\u0646\u064a\u0645\u064a",
     "g_d1": "Eva\u060c Sylphiette \u0648\u0627\u0644\u0645\u0632\u064a\u062f",
     "g_t2": "\u0631\u064a\u0627\u0636\u0629 \u0648\u0645\u0627\u0631\u0641\u0644",
@@ -767,7 +767,7 @@ T["ar"] = {
     "foot_pol2": "\u0634\u0631\u0648\u0637 \u0627\u0644\u062e\u062f\u0645\u0629",
     "foot_pol3": "\u0633\u064a\u0627\u0633\u0629 DMCA",
     "foot_pol4": "\u0633\u064a\u0627\u0633\u0629 UGC",
-    "copyright": "Tendies Wallpaper \u0647\u064a \u0635\u0641\u062d\u0629 \u062a\u0639\u0631\u064a\u0641\u064a\u0629 \u0648\u0625\u062d\u0627\u0644\u0629 \u0644\u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u062e\u0644\u0641\u064a\u0627\u062a \u0627\u0644\u0645\u062e\u062a\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u062a\u0636\u0627\u0641\u0629 \u0639\u0644\u0649 <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. \u062a\u064f\u0637\u0628\u0651\u0642 \u062e\u0644\u0641\u064a\u0627\u062a Nugget \u0639\u0628\u0631 \u0623\u062f\u0627\u0629 Nugget \u0645\u0641\u062a\u0648\u062d\u0629 \u0627\u0644\u0645\u0635\u062f\u0631 (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple \u0648 iPhone \u0648 iPad \u0648 iOS \u0639\u0644\u0627\u0645\u0627\u062a \u062a\u062c\u0627\u0631\u064a\u0629 \u0644\u0634\u0631\u0643\u0629 Apple Inc. \u0647\u0630\u0627 \u0627\u0644\u0645\u0648\u0642\u0639 \u063a\u064a\u0631 \u062a\u0627\u0628\u0639 \u0644\u0634\u0631\u0643\u0629 \u0622\u0628\u0644.",
+    "copyright": "Tendies Wallpaper \u0647\u064a \u0635\u0641\u062d\u0629 \u062a\u0639\u0631\u064a\u0641\u064a\u0629 \u0648\u0625\u062d\u0627\u0644\u0629 \u0644\u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u062e\u0644\u0641\u064a\u0627\u062a \u0627\u0644\u0645\u062e\u062a\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u062a\u0636\u0627\u0641\u0629 \u0639\u0644\u0649 <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. \u062a\u064f\u0637\u0628\u0651\u0642 \u062e\u0644\u0641\u064a\u0627\u062a Nugget \u0639\u0628\u0631 \u0623\u062f\u0627\u0629 Nugget \u0645\u0641\u062a\u0648\u062d\u0629 \u0627\u0644\u0645\u0635\u062f\u0631 (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple \u0648 iPhone \u0648 iPad \u0648 iOS \u0639\u0644\u0627\u0645\u0627\u062a \u062a\u062c\u0627\u0631\u064a\u0629 \u0644\u0634\u0631\u0643\u0629 Apple Inc. \u0647\u0630\u0627 \u0627\u0644\u0645\u0648\u0642\u0639 \u063a\u064a\u0631 \u062a\u0627\u0628\u0639 \u0644\u0634\u0631\u0643\u0629 \u0622\u0628\u0644.",
     "title": "Tendies Wallpaper &mdash; \u062e\u0644\u0641\u064a\u0627\u062a iOS \u0627\u0644\u0645\u062a\u062d\u0631\u0643\u0629 \u0644\u0623\u062f\u0627\u0629 Nugget",
     "desc": "Tendies Wallpaper \u0647\u064a \u0645\u0648\u0637\u0646 \u062e\u0644\u0641\u064a\u0627\u062a iOS \u0648 iPadOS \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a\u0629 \u0644\u0623\u062f\u0627\u0629 Nugget. \u062a\u0639\u0631\u0641 \u0639\u0644\u0649 \u0645\u0644\u0641 .tendies \u0648\u0643\u064a\u0641\u064a\u0629 \u062a\u062b\u0628\u064a\u062a \u062e\u0644\u0641\u064a\u0627\u062a \u0645\u062a\u062d\u0631\u0643\u0629 \u062f\u0648\u0646 \u062c\u064a\u0644\u0628\u0631\u064a\u0643\u060c \u0648\u0627\u0633\u062a\u0643\u0634\u0641 \u0627\u0644\u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0639\u0644\u0649 Nugget Wallpaper.",
     "kw": "\u062e\u0644\u0641\u064a\u0629 tendies, \u0645\u0644\u0641 tendies, \u062e\u0644\u0641\u064a\u0629 Nugget, \u062e\u0644\u0641\u064a\u0629 iOS \u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a\u0629, \u062e\u0644\u0641\u064a\u0629 PosterBoard, \u062e\u0644\u0641\u064a\u0629 ios 18, \u062e\u0644\u0641\u064a\u0629 ios 27, \u062e\u0644\u0641\u064a\u0629 \u0634\u0627\u0634\u0629 \u0642\u0641\u0644 \u0645\u062a\u062d\u0631\u0643\u0629",
@@ -792,7 +792,7 @@ T["pt"] = {
     "stat3b": "C\u00f3digo aberto e comunit\u00e1rio",
     "about_tag": "O que \u00e9 o Tendies Wallpaper?",
     "about_h2": "Pap\u00e9is de parede animados para iPhone e iPad, bem feitos",
-    "about_p": "O Tendies Wallpaper \u00e9 a marca por tr\u00e1s de uma biblioteca crescente de pap\u00e9is de parede din\u00e2micos para a tela de bloqueio, criados para o ecossistema Nugget. Cada papel de parede \u00e9 empacotado como um <strong>arquivo .tendies</strong>, um pacote PosterBoard que transforma a tela de bloqueio nativa da Apple em uma tela viva. A cole\u00e7\u00e3o completa fica em <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "O Tendies Wallpaper \u00e9 a marca por tr\u00e1s de uma biblioteca crescente de pap\u00e9is de parede din\u00e2micos para a tela de bloqueio, criados para o ecossistema Nugget. Cada papel de parede \u00e9 empacotado como um <strong>arquivo .tendies</strong>, um pacote PosterBoard que transforma a tela de bloqueio nativa da Apple em uma tela viva. A cole\u00e7\u00e3o completa fica em <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "Realmente din\u00e2mico",
     "c1d": "Movimento, profundidade e anima\u00e7\u00e3o na tela de bloqueio nativa, e n\u00e3o uma imagem est\u00e1tica. Cada papel tendies \u00e9 criado para parecer uma tela viva premium.",
     "c2t": "Sem jailbreak",
@@ -800,7 +800,7 @@ T["pt"] = {
     "c3t": "Biblioteca selecionada",
     "c3d": "Anime, mang\u00e1, esportes, Marvel, sonhos espaciais e muito mais, uma galeria selecionada atualizada toda semana no site do Nugget Wallpaper.",
     "c4t": "Movido por Nugget",
-    "c4d": "Constru\u00eddo sobre a ferramenta de c\u00f3digo aberto <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> do leminlimez, confi\u00e1vel para uma comunidade de milhares de usu\u00e1rios.",
+    "c4d": "Constru\u00eddo sobre a ferramenta de c\u00f3digo aberto <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> do leminlimez, confi\u00e1vel para uma comunidade de milhares de usu\u00e1rios.",
     "c5t": "iPhone e iPad",
     "c5d": "Funciona em iPhones e iPads compat\u00edveis com iOS e iPadOS 17 a 27, com ou sem Dynamic Island.",
     "c6t": "Revers\u00edvel e seguro",
@@ -821,10 +821,10 @@ T["pt"] = {
     "s3_d": "Abra o PosterBoard dentro do Nugget, selecione o arquivo e clique em Apply Changes.",
     "s4_t": "Reinicie e aproveite",
     "s4_d": "Ap\u00f3s reiniciar, abra o editor da tela de bloqueio e encontre seu novo papel em Collections ou Favorites.",
-    "install_note": "Com problemas? Leia o <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">tutorial oficial do Nugget Wallpaper</a> ou entre nos canais da comunidade abaixo.",
+    "install_note": "Com problemas? Leia o <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">tutorial oficial do Nugget Wallpaper</a> ou entre nos canais da comunidade abaixo.",
     "gallery_tag": "A biblioteca",
     "gallery_h2": "Explore a galeria do Tendies Wallpaper",
-    "gallery_p": "Cada papel tendies abaixo est\u00e1 hospedado e dispon\u00edvel para download no <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Ordene a galeria por <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">Recentes</a> ou <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">Populares</a> para ver as tend\u00eancias.",
+    "gallery_p": "Cada papel tendies abaixo est\u00e1 hospedado e dispon\u00edvel para download no <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Ordene a galeria por <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">Recentes</a> ou <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">Populares</a> para ver as tend\u00eancias.",
     "g_t1": "Anime",
     "g_d1": "Evangelion, Sylphiette e mais",
     "g_t2": "Esportes e Marvel",
@@ -879,7 +879,7 @@ T["pt"] = {
     "foot_pol2": "Termos de servi\u00e7o",
     "foot_pol3": "Pol\u00edtica DMCA",
     "foot_pol4": "Pol\u00edtica UGC",
-    "copyright": "O Tendies Wallpaper \u00e9 uma p\u00e1gina de apresenta\u00e7\u00e3o e refer\u00eancia da biblioteca de pap\u00e9is de parede hospedada em <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. Os pap\u00e9is Nugget s\u00e3o aplicados pela ferramenta de c\u00f3digo aberto Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple, iPhone, iPad e iOS s\u00e3o marcas da Apple Inc. Este site n\u00e3o \u00e9 afiliado \u00e0 Apple.",
+    "copyright": "O Tendies Wallpaper \u00e9 uma p\u00e1gina de apresenta\u00e7\u00e3o e refer\u00eancia da biblioteca de pap\u00e9is de parede hospedada em <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. Os pap\u00e9is Nugget s\u00e3o aplicados pela ferramenta de c\u00f3digo aberto Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple, iPhone, iPad e iOS s\u00e3o marcas da Apple Inc. Este site n\u00e3o \u00e9 afiliado \u00e0 Apple.",
     "title": "Tendies Wallpaper &mdash; Pap\u00e9is de parede din\u00e2micos iOS para Nugget",
     "desc": "O Tendies Wallpaper \u00e9 a casa dos pap\u00e9is de parede din\u00e2micos para iOS e iPadOS com Nugget. Saiba o que \u00e9 um arquivo .tendies, como instalar pap\u00e9is animados sem jailbreak e explore a biblioteca completa no Nugget Wallpaper.",
     "kw": "papel tendies, arquivo tendies, papel Nugget, papel din\u00e2mico iOS, papel PosterBoard, papel ios 18, papel ios 27, papel animado tela de bloqueio",
@@ -904,7 +904,7 @@ T["ru"] = {
     "stat3b": "\u041e\u0442\u043a\u0440\u044b\u0442\u044b\u0439 \u043a\u043e\u0434 \u0438 \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u043e",
     "about_tag": "\u0427\u0442\u043e \u0442\u0430\u043a\u043e\u0435 Tendies Wallpaper?",
     "about_h2": "\u0410\u043d\u0438\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0435 \u043e\u0431\u043e\u0438 \u0434\u043b\u044f iPhone \u0438 iPad, \u043a\u043e\u0442\u043e\u0440\u044b\u0435 \u0434\u0435\u043b\u0430\u044e\u0442\u0441\u044f \u043f\u043e \u0434\u043e\u043c\u0443",
-    "about_p": "Tendies Wallpaper \u2014 \u0431\u0440\u0435\u043d\u0434 \u0440\u0430\u0441\u0442\u0443\u0449\u0435\u0439 \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0438 \u0434\u0438\u043d\u0430\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043e\u0431\u043e\u0435\u0432 \u0434\u043b\u044f \u044d\u043a\u0440\u0430\u043d\u0430 \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438 \u044d\u043a\u043e\u0441\u0438\u0441\u0442\u0435\u043c\u044b Nugget. \u041a\u0430\u0436\u0434\u044b\u0435 \u043e\u0431\u043e\u0438 \u0443\u043f\u0430\u043a\u043e\u0432\u0430\u043d\u044b \u043a\u0430\u043a <strong>\u0444\u0430\u0439\u043b .tendies</strong> \u2014 \u043f\u0430\u043a\u0435\u0442 PosterBoard, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u043f\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u043d\u0430\u0442\u0438\u0432\u043d\u044b\u0439 \u044d\u043a\u0440\u0430\u043d \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438 Apple \u0432 \u0436\u0438\u0432\u043e\u0439 \u044d\u043a\u0440\u0430\u043d. \u041f\u043e\u043b\u043d\u0430\u044f \u043a\u043e\u043b\u043b\u0435\u043a\u0446\u0438\u044f \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043d\u0430 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">\u0441\u0430\u0439\u0442\u0435 Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "Tendies Wallpaper \u2014 \u0431\u0440\u0435\u043d\u0434 \u0440\u0430\u0441\u0442\u0443\u0449\u0435\u0439 \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0438 \u0434\u0438\u043d\u0430\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043e\u0431\u043e\u0435\u0432 \u0434\u043b\u044f \u044d\u043a\u0440\u0430\u043d\u0430 \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438 \u044d\u043a\u043e\u0441\u0438\u0441\u0442\u0435\u043c\u044b Nugget. \u041a\u0430\u0436\u0434\u044b\u0435 \u043e\u0431\u043e\u0438 \u0443\u043f\u0430\u043a\u043e\u0432\u0430\u043d\u044b \u043a\u0430\u043a <strong>\u0444\u0430\u0439\u043b .tendies</strong> \u2014 \u043f\u0430\u043a\u0435\u0442 PosterBoard, \u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u043f\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u0442 \u043d\u0430\u0442\u0438\u0432\u043d\u044b\u0439 \u044d\u043a\u0440\u0430\u043d \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438 Apple \u0432 \u0436\u0438\u0432\u043e\u0439 \u044d\u043a\u0440\u0430\u043d. \u041f\u043e\u043b\u043d\u0430\u044f \u043a\u043e\u043b\u043b\u0435\u043a\u0446\u0438\u044f \u043d\u0430\u0445\u043e\u0434\u0438\u0442\u0441\u044f \u043d\u0430 <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">\u0441\u0430\u0439\u0442\u0435 Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "\u0414\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u0434\u0438\u043d\u0430\u043c\u0438\u0447\u043d\u044b\u0435",
     "c1d": "\u0414\u0432\u0438\u0436\u0435\u043d\u0438\u0435, \u0433\u043b\u0443\u0431\u0438\u043d\u0430 \u0438 \u0430\u043d\u0438\u043c\u0430\u0446\u0438\u044f \u043d\u0430 \u043d\u0430\u0442\u0438\u0432\u043d\u043e\u043c \u044d\u043a\u0440\u0430\u043d\u0435 \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438, \u0430 \u043d\u0435 \u0441\u0442\u0430\u0442\u0438\u0447\u043d\u0430\u044f \u043a\u0430\u0440\u0442\u0438\u043d\u043a\u0430. \u041a\u0430\u0436\u0434\u044b\u0435 \u043e\u0431\u043e\u0438 tendies \u0441\u043e\u0437\u0434\u0430\u043d\u044b, \u0447\u0442\u043e\u0431\u044b \u0432\u044b\u0433\u043b\u044f\u0434\u0435\u0442\u044c \u043a\u0430\u043a \u043f\u0440\u0435\u043c\u0438\u0443\u043c-\u0436\u0438\u0432\u043e\u0439 \u044d\u043a\u0440\u0430\u043d.",
     "c2t": "\u0411\u0435\u0437 \u0434\u0436\u0435\u0439\u043b\u0431\u0440\u0435\u0439\u043a\u0430",
@@ -912,7 +912,7 @@ T["ru"] = {
     "c3t": "\u041a\u0443\u0440\u0438\u0440\u0443\u0435\u043c\u0430\u044f \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430",
     "c3d": "\u0410\u043d\u0438\u043c\u0435, \u043c\u0430\u043d\u0433\u0430, \u0441\u043f\u043e\u0440\u0442, Marvel, \u043a\u043e\u0441\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0441\u043d\u044b \u0438 \u043c\u043d\u043e\u0433\u043e\u0435 \u0434\u0440\u0443\u0433\u043e\u0435 \u2014 \u043a\u0443\u0440\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u0430\u044f \u0433\u0430\u043b\u0435\u0440\u0435\u044f, \u043f\u043e\u043f\u043e\u043b\u043d\u044f\u044e\u0449\u0430\u044f\u0441\u044f \u043a\u0430\u0436\u0434\u0443\u044e \u043d\u0435\u0434\u0435\u043b\u044e \u043d\u0430 \u0441\u0430\u0439\u0442\u0435 Nugget Wallpaper.",
     "c4t": "\u0420\u0430\u0431\u043e\u0442\u0430\u0435\u0442 \u043d\u0430 Nugget",
-    "c4d": "\u041f\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0430 \u043d\u0430 \u043e\u0442\u043a\u0440\u044b\u0442\u043e\u043c \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u0435 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> \u043e\u0442 leminlimez, \u043a\u043e\u0442\u043e\u0440\u043e\u043c\u0443 \u0434\u043e\u0432\u0435\u0440\u044f\u044e\u0442 \u0442\u044b\u0441\u044f\u0447\u0438 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u0435\u0439.",
+    "c4d": "\u041f\u043e\u0441\u0442\u0440\u043e\u0435\u043d\u0430 \u043d\u0430 \u043e\u0442\u043a\u0440\u044b\u0442\u043e\u043c \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u0435 <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> \u043e\u0442 leminlimez, \u043a\u043e\u0442\u043e\u0440\u043e\u043c\u0443 \u0434\u043e\u0432\u0435\u0440\u044f\u044e\u0442 \u0442\u044b\u0441\u044f\u0447\u0438 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u0435\u0439.",
     "c5t": "iPhone \u0438 iPad",
     "c5d": "\u0420\u0430\u0431\u043e\u0442\u0430\u0435\u0442 \u043d\u0430 iPhone \u0438 iPad \u0441 iOS \u0438 iPadOS 17&ndash;27, \u0441 Dynamic Island \u0438 \u0431\u0435\u0437 \u043d\u0435\u0435.",
     "c6t": "\u041e\u0431\u0440\u0430\u0442\u0438\u043c\u043e \u0438 \u0431\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e",
@@ -933,10 +933,10 @@ T["ru"] = {
     "s3_d": "\u041e\u0442\u043a\u0440\u043e\u0439\u0442\u0435 PosterBoard \u0432 Nugget, \u0432\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0444\u0430\u0439\u043b \u0438 \u043d\u0430\u0436\u043c\u0438\u0442\u0435 Apply Changes.",
     "s4_t": "\u041f\u0435\u0440\u0435\u0437\u0430\u0433\u0440\u0443\u0437\u0438\u0442\u0435 \u0438 \u043d\u0430\u0441\u043b\u0430\u0436\u0434\u0430\u0439\u0442\u0435\u0441\u044c",
     "s4_d": "\u041f\u043e\u0441\u043b\u0435 \u043f\u0435\u0440\u0435\u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0438 \u043e\u0442\u043a\u0440\u043e\u0439\u0442\u0435 \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440 \u044d\u043a\u0440\u0430\u043d\u0430 \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438 \u0438 \u043d\u0430\u0439\u0434\u0438\u0442\u0435 \u043d\u043e\u0432\u044b\u0435 \u043e\u0431\u043e\u0438 \u0432 Collections \u0438\u043b\u0438 Favorites.",
-    "install_note": "\u041d\u0435 \u043f\u043e\u043b\u0443\u0447\u0430\u0435\u0442\u0441\u044f? \u041f\u0440\u043e\u0447\u0438\u0442\u0430\u0439\u0442\u0435 <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">\u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0433\u0430\u0439\u0434 Nugget Wallpaper</a> \u0438\u043b\u0438 \u043f\u0440\u0438\u0441\u043e\u0435\u0434\u0438\u043d\u044f\u0439\u0442\u0435\u0441\u044c \u043a \u043a\u0430\u043d\u0430\u043b\u0430\u043c \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0430 \u043d\u0438\u0436\u0435.",
+    "install_note": "\u041d\u0435 \u043f\u043e\u043b\u0443\u0447\u0430\u0435\u0442\u0441\u044f? \u041f\u0440\u043e\u0447\u0438\u0442\u0430\u0439\u0442\u0435 <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">\u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0439 \u0433\u0430\u0439\u0434 Nugget Wallpaper</a> \u0438\u043b\u0438 \u043f\u0440\u0438\u0441\u043e\u0435\u0434\u0438\u043d\u044f\u0439\u0442\u0435\u0441\u044c \u043a \u043a\u0430\u043d\u0430\u043b\u0430\u043c \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u0430 \u043d\u0438\u0436\u0435.",
     "gallery_tag": "\u0411\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0430",
     "gallery_h2": "\u0418\u0441\u0441\u043b\u0435\u0434\u0443\u0439\u0442\u0435 \u0433\u0430\u043b\u0435\u0440\u0435\u044e Tendies Wallpaper",
-    "gallery_p": "\u041a\u0430\u0436\u0434\u044b\u0435 \u043e\u0431\u043e\u0438 tendies \u043d\u0438\u0436\u0435 \u0445\u0440\u0430\u043d\u044f\u0442\u0441\u044f \u0438 \u0441\u043a\u0430\u0447\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u0441 <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. \u0421\u043e\u0440\u0442\u0438\u0440\u0443\u0439\u0442\u0435 \u043f\u043e <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">\u043d\u043e\u0432\u0438\u043d\u043a\u0430\u043c</a> \u0438\u043b\u0438 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">\u043f\u043e\u043f\u0443\u043b\u044f\u0440\u043d\u043e\u043c\u0443</a>, \u0447\u0442\u043e\u0431\u044b \u0443\u0432\u0438\u0434\u0435\u0442\u044c \u0442\u0440\u0435\u043d\u0434\u044b.",
+    "gallery_p": "\u041a\u0430\u0436\u0434\u044b\u0435 \u043e\u0431\u043e\u0438 tendies \u043d\u0438\u0436\u0435 \u0445\u0440\u0430\u043d\u044f\u0442\u0441\u044f \u0438 \u0441\u043a\u0430\u0447\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u0441 <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. \u0421\u043e\u0440\u0442\u0438\u0440\u0443\u0439\u0442\u0435 \u043f\u043e <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">\u043d\u043e\u0432\u0438\u043d\u043a\u0430\u043c</a> \u0438\u043b\u0438 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">\u043f\u043e\u043f\u0443\u043b\u044f\u0440\u043d\u043e\u043c\u0443</a>, \u0447\u0442\u043e\u0431\u044b \u0443\u0432\u0438\u0434\u0435\u0442\u044c \u0442\u0440\u0435\u043d\u0434\u044b.",
     "g_t1": "\u0410\u043d\u0438\u043c\u0435",
     "g_d1": "Evangelion, Sylphiette \u0438 \u0434\u0440\u0443\u0433\u0438\u0435",
     "g_t2": "\u0421\u043f\u043e\u0440\u0442 \u0438 Marvel",
@@ -991,7 +991,7 @@ T["ru"] = {
     "foot_pol2": "\u0423\u0441\u043b\u043e\u0432\u0438\u044f \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f",
     "foot_pol3": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 DMCA",
     "foot_pol4": "\u041f\u043e\u043b\u0438\u0442\u0438\u043a\u0430 UGC",
-    "copyright": "Tendies Wallpaper \u2014 \u044d\u0442\u043e \u043e\u0431\u0437\u043e\u0440\u043d\u0430\u044f \u0438 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0438 \u043e\u0431\u043e\u0435\u0432, \u0440\u0430\u0437\u043c\u0435\u0449\u0435\u043d\u043d\u043e\u0439 \u043d\u0430 <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>. \u041e\u0431\u043e\u0438 Nugget \u0443\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u043e\u043c \u0441 \u043e\u0442\u043a\u0440\u044b\u0442\u044b\u043c \u043a\u043e\u0434\u043e\u043c Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple, iPhone, iPad \u0438 iOS \u2014 \u0442\u043e\u0440\u0433\u043e\u0432\u044b\u0435 \u043c\u0430\u0440\u043a\u0438 Apple Inc. \u042d\u0442\u043e\u0442 \u0441\u0430\u0439\u0442 \u043d\u0435 \u0430\u0444\u0444\u0438\u043b\u0438\u0440\u043e\u0432\u0430\u043d \u0441 Apple.",
+    "copyright": "Tendies Wallpaper \u2014 \u044d\u0442\u043e \u043e\u0431\u0437\u043e\u0440\u043d\u0430\u044f \u0438 \u0441\u043f\u0440\u0430\u0432\u043e\u0447\u043d\u0430\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0438 \u043e\u0431\u043e\u0435\u0432, \u0440\u0430\u0437\u043c\u0435\u0449\u0435\u043d\u043d\u043e\u0439 \u043d\u0430 <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>. \u041e\u0431\u043e\u0438 Nugget \u0443\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u044e\u0442\u0441\u044f \u0438\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u043e\u043c \u0441 \u043e\u0442\u043a\u0440\u044b\u0442\u044b\u043c \u043a\u043e\u0434\u043e\u043c Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple, iPhone, iPad \u0438 iOS \u2014 \u0442\u043e\u0440\u0433\u043e\u0432\u044b\u0435 \u043c\u0430\u0440\u043a\u0438 Apple Inc. \u042d\u0442\u043e\u0442 \u0441\u0430\u0439\u0442 \u043d\u0435 \u0430\u0444\u0444\u0438\u043b\u0438\u0440\u043e\u0432\u0430\u043d \u0441 Apple.",
     "title": "Tendies Wallpaper \u2014 \u0434\u0438\u043d\u0430\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043e\u0431\u043e\u0438 iOS \u0434\u043b\u044f Nugget",
     "desc": "Tendies Wallpaper \u2014 \u0434\u043e\u043c \u0434\u0438\u043d\u0430\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u043e\u0431\u043e\u0435\u0432 \u0434\u043b\u044f iOS \u0438 iPadOS \u0441 Nugget. \u0423\u0437\u043d\u0430\u0439\u0442\u0435, \u0447\u0442\u043e \u0442\u0430\u043a\u043e\u0435 \u0444\u0430\u0439\u043b .tendies, \u043a\u0430\u043a \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c \u0430\u043d\u0438\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0435 \u043e\u0431\u043e\u0438 \u0431\u0435\u0437 \u0434\u0436\u0435\u0439\u043b\u0431\u0440\u0435\u0439\u043a\u0430 \u0438 \u0438\u0437\u0443\u0447\u0438\u0442\u0435 \u0431\u0438\u0431\u043b\u0438\u043e\u0442\u0435\u043a\u0443 \u043d\u0430 Nugget Wallpaper.",
     "kw": "\u043e\u0431\u043e\u0438 tendies, \u0444\u0430\u0439\u043b tendies, \u043e\u0431\u043e\u0438 Nugget, \u0434\u0438\u043d\u0430\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043e\u0431\u043e\u0438 iOS, \u043e\u0431\u043e\u0438 PosterBoard, \u043e\u0431\u043e\u0438 ios 18, \u043e\u0431\u043e\u0438 ios 27, \u0430\u043d\u0438\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0439 \u044d\u043a\u0440\u0430\u043d \u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u043a\u0438",
@@ -1016,7 +1016,7 @@ T["ja"] = {
     "stat3b": "\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u3067\u30b3\u30df\u30e5\u30cb\u30c6\u30a3",
     "about_tag": "Tendies Wallpaper \u3068\u306f?",
     "about_h2": "iPhone \u30fb iPad \u306e\u52d5\u7684\u58c1\u7d19\u3001\u304f\u3063\u3061\u308a\u3057\u3066\u3044\u307e\u3059",
-    "about_p": "Tendies Wallpaper \u306f Nugget \u30a8\u30b3\u30b7\u30b9\u30c6\u30e0\u5411\u3051\u30ed\u30c3\u30af\u753b\u9762\u306e\u52d5\u7684\u58c1\u7d19\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc\u306e\u30d6\u30e9\u30f3\u30c9\u3067\u3059\u3002\u5404\u58c1\u7d19\u306f <strong>.tendies \u30d5\u30a1\u30a4\u30eb</strong> \u3068\u3057\u3066\u30d1\u30c3\u30b1\u30fc\u30b8\u5316\u3055\u308c\u3001Apple \u306e\u30cd\u30a4\u30c6\u30a3\u30d6\u30ed\u30c3\u30af\u753b\u9762\u3092\u751f\u304d\u305f\u3089\u308b\u753b\u9762\u306b\u5909\u3048\u308b PosterBoard \u30d1\u30c3\u30b1\u30fc\u30b8\u306b\u306a\u308a\u307e\u3059\u3002\u5168\u30b3\u30ec\u30af\u30b7\u30e7\u30f3\u306f <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> \u306b\u3042\u308a\u307e\u3059\u3002",
+    "about_p": "Tendies Wallpaper \u306f Nugget \u30a8\u30b3\u30b7\u30b9\u30c6\u30e0\u5411\u3051\u30ed\u30c3\u30af\u753b\u9762\u306e\u52d5\u7684\u58c1\u7d19\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc\u306e\u30d6\u30e9\u30f3\u30c9\u3067\u3059\u3002\u5404\u58c1\u7d19\u306f <strong>.tendies \u30d5\u30a1\u30a4\u30eb</strong> \u3068\u3057\u3066\u30d1\u30c3\u30b1\u30fc\u30b8\u5316\u3055\u308c\u3001Apple \u306e\u30cd\u30a4\u30c6\u30a3\u30d6\u30ed\u30c3\u30af\u753b\u9762\u3092\u751f\u304d\u305f\u3089\u308b\u753b\u9762\u306b\u5909\u3048\u308b PosterBoard \u30d1\u30c3\u30b1\u30fc\u30b8\u306b\u306a\u308a\u307e\u3059\u3002\u5168\u30b3\u30ec\u30af\u30b7\u30e7\u30f3\u306f <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> \u306b\u3042\u308a\u307e\u3059\u3002",
     "c1t": "\u672c\u5f53\u306e\u52d5\u7684",
     "c1d": "\u30cd\u30a4\u30c6\u30a3\u30d6\u30ed\u30c3\u30af\u753b\u9762\u306b\u52d5\u304d\u3068\u5965\u884c\u304d\u3068\u30a2\u30cb\u30e1\u30fc\u30b7\u30e7\u30f3\u3002\u9759\u6b62\u753b\u50cf\u3058\u3083\u3042\u308a\u307e\u305b\u3093\u3002\u305d\u308c\u305e\u308c\u306e tendies \u58c1\u7d19\u306f\u30d7\u30ec\u30df\u30a2\u30e0\u306a\u751f\u304d\u305f\u3089\u308b\u753b\u9762\u3092\u76ee\u6307\u3057\u3066\u4f5c\u3089\u308c\u3066\u3044\u307e\u3059\u3002",
     "c2t": "\u30b8\u30a7\u30a4\u30eb\u30d6\u30ec\u30a4\u30af\u4e0d\u8981",
@@ -1024,7 +1024,7 @@ T["ja"] = {
     "c3t": "\u30ad\u30e5\u30ec\u30fc\u30b7\u30e7\u30f3\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc",
     "c3d": "\u30a2\u30cb\u30e1\u3001\u30de\u30f3\u30ac\u3001\u30b9\u30dd\u30fc\u30c4\u3001Marvel\u3001\u5b87\u5b99\u306e\u5922\u306a\u3069\u3002Nugget Wallpaper \u3067\u6bce\u9031\u66f4\u65b0\u3055\u308c\u308b\u30ad\u30e5\u30ec\u30fc\u30c8\u3055\u308c\u305f\u30ae\u30e3\u30e9\u30ea\u30fc\u3067\u3059\u3002",
     "c4t": "Nugget \u518d\u99d0\u307f",
-    "c4d": "\u6570\u5343\u4e07\u4eba\u306e\u30e6\u30fc\u30b6\u30fc\u304c\u4fe1\u3089\u3089\u308c\u308b leminlimez \u6c0f\u306e\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u30c4\u30fc\u30eb <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> \u3092\u57fa\u76e4\u306b\u69cb\u7bc9\u3002",
+    "c4d": "\u6570\u5343\u4e07\u4eba\u306e\u30e6\u30fc\u30b6\u30fc\u304c\u4fe1\u3089\u3089\u308c\u308b leminlimez \u6c0f\u306e\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u30c4\u30fc\u30eb <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> \u3092\u57fa\u76e4\u306b\u69cb\u7bc9\u3002",
     "c5t": "iPhone \u30fb iPad",
     "c5d": "iOS / iPadOS 17&ndash;27 \u5bfe\u5fdc\u306e iPhone \u30fb iPad \u3067\u4f7f\u7528\u3067\u304d\u307e\u3059\u3002Dynamic Island \u306e\u6709\u7121\u306b\u3088\u3089\u306a\u3044\u3002",
     "c6t": "\u53d6\u308a\u6d88\u3057\u304c\u53ef\u80fd\u3067\u5b89\u5168",
@@ -1045,10 +1045,10 @@ T["ja"] = {
     "s3_d": "Nugget \u5185\u306e PosterBoard \u3092\u958b\u3044\u3066\u30d5\u30a1\u30a4\u30eb\u3092\u9078\u3073\u3001Apply Changes \u3092\u30af\u30ea\u30c3\u30af\u3002",
     "s4_t": "\u518d\u8d77\u52d5\u3057\u3066\u697d\u3057\u3080",
     "s4_d": "\u518d\u8d77\u52d5\u5f8c\u3001\u30ed\u30c3\u30af\u753b\u9762\u30a8\u30c7\u30a3\u30bf\u3067 Collections \u307e\u305f\u306f Favorites \u306b\u65b0\u3057\u3044\u58c1\u7d19\u304c\u3042\u308a\u307e\u3059\u3002",
-    "install_note": "\u3064\u307e\u3065\u3044\u305f? <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper \u516c\u5f0f\u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb</a> \u3092\u8aad\u3080\u304b\u3001\u4e0b\u8a18\u306e\u30b3\u30df\u30e5\u30cb\u30c6\u30a3\u306b\u304a\u8cb8\u3057\u4e0b\u3055\u3044\u3002",
+    "install_note": "\u3064\u307e\u3065\u3044\u305f? <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">Nugget Wallpaper \u516c\u5f0f\u30c1\u30e5\u30fc\u30c8\u30ea\u30a2\u30eb</a> \u3092\u8aad\u3080\u304b\u3001\u4e0b\u8a18\u306e\u30b3\u30df\u30e5\u30cb\u30c6\u30a3\u306b\u304a\u8cb8\u3057\u4e0b\u3055\u3044\u3002",
     "gallery_tag": "\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc",
     "gallery_h2": "Tendies Wallpaper \u30ae\u30e3\u30e9\u30ea\u30fc\u3092\u63a2\u3059",
-    "gallery_p": "\u4e0b\u8a18\u306e tendies \u58c1\u7d19\u306f\u3001\u3059\u3079\u3066 <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> \u3067\u516c\u958b\u30fb\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3067\u304d\u307e\u3059\u3002<a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">\u65b0\u7740\u9806</a> \u3084 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">\u4eba\u6c17\u9806</a> \u3067\u30c8\u30ec\u30f3\u30c9\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002",
+    "gallery_p": "\u4e0b\u8a18\u306e tendies \u58c1\u7d19\u306f\u3001\u3059\u3079\u3066 <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> \u3067\u516c\u958b\u30fb\u30c0\u30a6\u30f3\u30ed\u30fc\u30c9\u3067\u304d\u307e\u3059\u3002<a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">\u65b0\u7740\u9806</a> \u3084 <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">\u4eba\u6c17\u9806</a> \u3067\u30c8\u30ec\u30f3\u30c9\u3092\u78ba\u8a8d\u3067\u304d\u307e\u3059\u3002",
     "g_t1": "\u30a2\u30cb\u30e1",
     "g_d1": "Evangelion\u3001Sylphiette \u306a\u3069",
     "g_t2": "\u30b9\u30dd\u30fc\u30c4\u3068 Marvel",
@@ -1103,7 +1103,7 @@ T["ja"] = {
     "foot_pol2": "\u5229\u7528\u898f\u7d04",
     "foot_pol3": "DMCA \u30dd\u30ea\u30b7\u30fc",
     "foot_pol4": "UGC \u30dd\u30ea\u30b7\u30fc",
-    "copyright": "Tendies Wallpaper \u306f <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> \u306e\u58c1\u7d19\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc\u306e\u7d39\u4ecb\u30fb\u53c2\u8003\u30da\u30fc\u30b8\u3067\u3059\u3002Nugget \u58c1\u7d19\u306f\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u30c4\u30fc\u30eb Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>) \u3067\u9069\u7528\u3055\u308c\u307e\u3059\u3002Apple\u3001iPhone\u3001iPad\u3001iOS \u306f Apple Inc. \u306e\u5546\u6a19\u3067\u3059\u3002\u5f53\u30b5\u30a4\u30c8\u306f Apple \u3068\u306f\u7121\u95a2\u4fc2\u3067\u3059\u3002",
+    "copyright": "Tendies Wallpaper \u306f <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> \u306e\u58c1\u7d19\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc\u306e\u7d39\u4ecb\u30fb\u53c2\u8003\u30da\u30fc\u30b8\u3067\u3059\u3002Nugget \u58c1\u7d19\u306f\u30aa\u30fc\u30d7\u30f3\u30bd\u30fc\u30b9\u30c4\u30fc\u30eb Nugget (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>) \u3067\u9069\u7528\u3055\u308c\u307e\u3059\u3002Apple\u3001iPhone\u3001iPad\u3001iOS \u306f Apple Inc. \u306e\u5546\u6a19\u3067\u3059\u3002\u5f53\u30b5\u30a4\u30c8\u306f Apple \u3068\u306f\u7121\u95a2\u4fc2\u3067\u3059\u3002",
     "title": "Tendies Wallpaper \u2014 Nugget \u5411\u3051 iOS \u52d5\u7684\u58c1\u7d19",
     "desc": "Tendies Wallpaper \u306f Nugget \u3067\u4f7f\u3048\u308b iOS / iPadOS \u52d5\u7684\u58c1\u7d19\u306e\u30db\u30fc\u30e0\u3067\u3059\u3002.tendies \u30d5\u30a1\u30a4\u30eb\u306e\u8aac\u660e\u3001\u30b8\u30a7\u30a4\u30eb\u30d6\u30ec\u30a4\u30af\u306a\u3057\u306e\u30a2\u30cb\u30e1\u58c1\u7d19\u5c0e\u5165\u65b9\u6cd5\u3001Nugget Wallpaper \u306e\u5168\u30e9\u30a4\u30d6\u30e9\u30ea\u30fc\u3092\u898b\u308a\u307e\u3057\u3087\u3046\u3002",
     "kw": "tendies \u58c1\u7d19, tendies \u30d5\u30a1\u30a4\u30eb, Nugget \u58c1\u7d19, iOS \u52d5\u7684\u58c1\u7d19, PosterBoard \u58c1\u7d19, ios 18 \u58c1\u7d19, ios 27 \u58c1\u7d19, \u30a2\u30cb\u30e1\u30fc\u30b7\u30e7\u30f3\u30ed\u30c3\u30af\u753b\u9762",
@@ -1128,7 +1128,7 @@ T["de"] = {
     "stat3b": "Open Source & Community",
     "about_tag": "Was ist Tendies Wallpaper?",
     "about_h2": "Animierte Wallpaper f\u00fcr iPhone und iPad \u2013 ordentlich gemacht",
-    "about_p": "Tendies Wallpaper ist die Marke hinter einer wachsenden Bibliothek dynamischer Sperrbildschirm-Wallpaper f\u00fcr das Nugget-\u00d6kosystem. Jedes Wallpaper ist als <strong>.tendies-Datei</strong> verpackt \u2013 ein PosterBoard-Paket, das Apples nativen Sperrbildschirm in einen lebendigen Bildschirm verwandelt. Die komplette Sammlung findest du auf <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a>.",
+    "about_p": "Tendies Wallpaper ist die Marke hinter einer wachsenden Bibliothek dynamischer Sperrbildschirm-Wallpaper f\u00fcr das Nugget-\u00d6kosystem. Jedes Wallpaper ist als <strong>.tendies-Datei</strong> verpackt \u2013 ein PosterBoard-Paket, das Apples nativen Sperrbildschirm in einen lebendigen Bildschirm verwandelt. Die komplette Sammlung findest du auf <a href=\"https://tendieswallpaper.com/en\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a>.",
     "c1t": "Wirklich dynamisch",
     "c1d": "Bewegung, Tiefe und Animation auf dem nativen Sperrbildschirm \u2013 kein statisches Bild. Jedes Tendies-Wallpaper ist darauf ausgelegt, wie ein Premium-Live-Bildschirm auszusehen.",
     "c2t": "Ohne Jailbreak",
@@ -1136,7 +1136,7 @@ T["de"] = {
     "c3t": "Kuratierte Bibliothek",
     "c3d": "Anime, Manga, Sport, Marvel, Space-Tr\u00e4ume und mehr \u2013 eine kuratierte Galerie, die auf der Nugget-Wallpaper-Seite w\u00f6chentlich aktualisiert wird.",
     "c4t": "Angetrieben von Nugget",
-    "c4d": "Basiert auf dem Open-Source-Tool <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">Nugget</a> von leminlimez, dem eine Community aus Tausenden von Nutzern vertraut.",
+    "c4d": "Basiert auf dem Open-Source-Tool <a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">Nugget</a> von leminlimez, dem eine Community aus Tausenden von Nutzern vertraut.",
     "c5t": "iPhone & iPad",
     "c5d": "Funktioniert auf iPhones und iPads mit iOS und iPadOS 17 bis 27 \u2013 mit oder ohne Dynamic Island.",
     "c6t": "R\u00fcckg\u00e4ngig & sicher",
@@ -1157,10 +1157,10 @@ T["de"] = {
     "s3_d": "\u00d6ffne PosterBoard in Nugget, w\u00e4hle die Datei und klicke auf Apply Changes.",
     "s4_t": "Neustart & genie\u00dfen",
     "s4_d": "Nach dem Neustart \u00f6ffne den Sperrbildschirm-Editor und finde dein neues Wallpaper unter Collections oder Favorites.",
-    "install_note": "Probleme? Lies das <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\" rel=\"noopener nofollow\">offizielle Nugget-Wallpaper-Tutorial</a> oder tritt den Community-Kan\u00e4len unten bei.",
+    "install_note": "Probleme? Lies das <a href=\"https://tendieswallpaper.com/en/tutorial/nugget\" target=\"_blank\">offizielle Nugget-Wallpaper-Tutorial</a> oder tritt den Community-Kan\u00e4len unten bei.",
     "gallery_tag": "Die Bibliothek",
     "gallery_h2": "Entdecke die Tendies-Wallpaper-Galerie",
-    "gallery_p": "Jedes unten gezeigte Tendies-Wallpaper ist auf <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> gehostet und verf\u00fcgbar. Sortiere die Galerie nach <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\" rel=\"noopener nofollow\">Neu</a> oder <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\" rel=\"noopener nofollow\">Beliebt</a>, um Trends zu sehen.",
+    "gallery_p": "Jedes unten gezeigte Tendies-Wallpaper ist auf <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> gehostet und verf\u00fcgbar. Sortiere die Galerie nach <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=latest\" target=\"_blank\">Neu</a> oder <a href=\"https://tendieswallpaper.com/en/wallpapers?sortBy=hot\" target=\"_blank\">Beliebt</a>, um Trends zu sehen.",
     "g_t1": "Anime",
     "g_d1": "Evangelion, Sylphiette & mehr",
     "g_t2": "Sport & Marvel",
@@ -1215,7 +1215,7 @@ T["de"] = {
     "foot_pol2": "Nutzungsbedingungen",
     "foot_pol3": "DMCA-Richtlinie",
     "foot_pol4": "UGC-Richtlinie",
-    "copyright": "Tendies Wallpaper ist eine Vorstellungs- und Referenzseite f\u00fcr die Wallpaper-Bibliothek, die auf <a href=\"https://tendieswallpaper.com\" target=\"_blank\" rel=\"noopener nofollow\">Nugget Wallpaper (mwallx.com)</a> gehostet wird. Nugget-Wallpapers werden mit dem Open-Source-Tool Nugget angewendet (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\" rel=\"noopener nofollow\">leminlimez/Nugget</a>). Apple, iPhone, iPad und iOS sind Marken der Apple Inc. Diese Website ist nicht mit Apple verbunden.",
+    "copyright": "Tendies Wallpaper ist eine Vorstellungs- und Referenzseite f\u00fcr die Wallpaper-Bibliothek, die auf <a href=\"https://tendieswallpaper.com\" target=\"_blank\">Nugget Wallpaper (mwallx.com)</a> gehostet wird. Nugget-Wallpapers werden mit dem Open-Source-Tool Nugget angewendet (<a href=\"https://github.com/leminlimez/Nugget\" target=\"_blank\">leminlimez/Nugget</a>). Apple, iPhone, iPad und iOS sind Marken der Apple Inc. Diese Website ist nicht mit Apple verbunden.",
     "title": "Tendies Wallpaper \u2013 dynamische iOS-Wallpaper f\u00fcr Nugget",
     "desc": "Tendies Wallpaper ist die Heimat dynamischer iOS- und iPadOS-Wallpapers mit Nugget. Erfahre, was eine .tendies-Datei ist, wie du animierte Wallpapers ohne Jailbreak installierst und entdecke die komplette Bibliothek auf Nugget Wallpaper.",
     "kw": "tendies wallpaper, tendies datei, nugget wallpaper, dynamisches ios wallpaper, posterboard wallpaper, ios 18 wallpaper, ios 27 wallpaper, animierter sperrbildschirm",
@@ -1228,8 +1228,8 @@ T["de"] = {
 NOW = "2026-02-17"
 
 WALL_URL = "https://tendieswallpaper.com/"
-TUTORIAL_URL = "https://nugget.host/en/tutorial/nugget"
-TOOL_URL = "https://nugget.host/"
+TUTORIAL_URL = "https://nuggetios.xyz/guides/getting-started"
+TOOL_URL = "https://nuggetios.xyz/"
 
 LINK_REWRITES = [
     ("https://tendieswallpaper.com/en/tutorial/nugget", TUTORIAL_URL),
@@ -1400,7 +1400,7 @@ def jsonld(lang, path):
         "url": BASE_URL + "/",
         "sameAs": [
             "https://tendieswallpaper.com/",
-            "https://nugget.host/",
+            "https://nuggetios.xyz/",
         ],
     }
     website = {
@@ -1662,7 +1662,7 @@ def build_page(loc):
             '</div>'
             '<div class="mt-4 pt-3 border-t border-white/[0.08] flex items-center justify-between text-xs">'
             '<a href="%s" class="text-indigo-400 hover:text-indigo-300 font-medium inline-flex items-center gap-1 transition-colors">Specs &amp; Guide &rarr;</a>'
-            '<a href="%s" target="_blank" rel="noopener nofollow" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-indigo-600 flex items-center justify-center text-white transition-all shadow-sm" title="Download on Official Store">&nearr;</a>'
+            '<a href="%s" target="_blank" class="w-7 h-7 rounded-lg bg-white/10 hover:bg-indigo-600 flex items-center justify-center text-white transition-all shadow-sm" title="Download on Official Store">&nearr;</a>'
             '</div>'
             '</div>'
             '</div>'
@@ -1689,7 +1689,7 @@ def build_page(loc):
     comm_html = ""
     for c in COMMUNITY:
         comm_html += (
-            '<a href="%s" target="_blank" rel="noopener nofollow" '
+            '<a href="%s" target="_blank" '
             'class="bg-white/[0.03] border border-white/[0.08] hover:border-indigo-500/30 hover:bg-white/[0.06] rounded-3xl p-6 sm:p-7 flex flex-col justify-between transition-all duration-200 group focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none shadow-sm shadow-black/20">'
             '<div class="flex items-center justify-between mb-4">'
             '<span class="text-white font-semibold text-base group-hover:text-indigo-300 transition-colors tracking-tight">%s</span>'
@@ -1708,7 +1708,7 @@ def build_page(loc):
     footer_cols = ""
     for title_key, items in footer_links:
         lis = "\n".join(
-            '<li><a href="%s" target="_blank" rel="noopener nofollow" class="text-slate-400 hover:text-white transition-colors text-sm focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none rounded">%s</a></li>' % (href, t(code, k)) for k, href in items
+            '<li><a href="%s" target="_blank" class="text-slate-400 hover:text-white transition-colors text-sm focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none rounded">%s</a></li>' % (href, t(code, k)) for k, href in items
         )
         footer_cols += (
             '<div><h4 class="text-white font-semibold text-sm tracking-tight mb-4">%s</h4><ul class="space-y-2.5">%s</ul></div>' % (t(code, title_key), lis)
@@ -1794,7 +1794,7 @@ tailwind.config = {{
         </a>
         <div class="hidden md:flex items-center gap-8">
           <ul class="flex items-center gap-6">{nav_links}</ul>
-          <a href="{gallery_url}" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{nav_cta} &rarr;</a>
+          <a href="{gallery_url}" target="_blank" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{nav_cta} &rarr;</a>
         </div>
         <div class="flex items-center gap-2">
           <label class="sr-only">{lang_label}</label>
@@ -1808,7 +1808,7 @@ tailwind.config = {{
               {lang_switcher}
             </div>
           </details>
-          <a href="{gallery_url}" target="_blank" rel="noopener nofollow" class="md:hidden rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white">{nav_cta_short}</a>
+          <a href="{gallery_url}" target="_blank" class="md:hidden rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white">{nav_cta_short}</a>
         </div>
       </div>
     </nav>
@@ -1835,9 +1835,9 @@ tailwind.config = {{
           </p>
 
           <div class="mt-10 flex flex-wrap items-center justify-center gap-3.5 sm:gap-4">
-            <a href="{gallery_url}" target="_blank" rel="noopener nofollow" class="rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-7 py-3.5 font-semibold text-white shadow-lg shadow-indigo-600/30 hover:shadow-indigo-600/40 border-t border-white/20 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{hero_btn1}</a>
+            <a href="{gallery_url}" target="_blank" class="rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-7 py-3.5 font-semibold text-white shadow-lg shadow-indigo-600/30 hover:shadow-indigo-600/40 border-t border-white/20 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{hero_btn1}</a>
             <a href="#install" class="rounded-xl border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] hover:border-white/20 active:scale-[0.98] px-6 py-3.5 font-medium text-slate-200 hover:text-white transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{hero_btn2}</a>
-            <a href="{tutorial_url}" target="_blank" rel="noopener nofollow" class="rounded-xl border border-transparent hover:border-white/10 px-6 py-3.5 font-medium text-slate-400 hover:text-white transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{hero_btn3} &rarr;</a>
+            <a href="{tutorial_url}" target="_blank" class="rounded-xl border border-transparent hover:border-white/10 px-6 py-3.5 font-medium text-slate-400 hover:text-white transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{hero_btn3} &rarr;</a>
           </div>
         </div>
 
@@ -2021,7 +2021,7 @@ tailwind.config = {{
           </div>
           <div class="flex items-center gap-3 self-start sm:self-auto shrink-0">
             <a href="{wallpapers_hub_url}" class="inline-flex items-center gap-1.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-indigo-400/50 hover:bg-white/[0.08] px-4 py-2.5 font-medium text-slate-200 transition-all text-xs sm:text-sm">Browse Catalog &rarr;</a>
-            <a href="{gallery_url}" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-5 py-2.5 font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all duration-200 text-xs sm:text-sm">{gallery_cta} &rarr;</a>
+            <a href="{gallery_url}" target="_blank" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-5 py-2.5 font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all duration-200 text-xs sm:text-sm">{gallery_cta} &rarr;</a>
           </div>
         </div>
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
@@ -2063,8 +2063,8 @@ tailwind.config = {{
           <h2 class="relative text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white text-balance">{cta_h2}</h2>
           <p class="relative mt-5 text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed text-pretty">{cta_p}</p>
           <div class="relative mt-10 flex flex-wrap justify-center gap-4">
-            <a href="{gallery_url}" target="_blank" rel="noopener nofollow" class="rounded-xl bg-white hover:bg-slate-100 active:scale-[0.98] px-7 py-3.5 font-semibold text-slate-950 shadow-lg shadow-white/10 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">{cta_btn1}</a>
-            <a href="{pricing_url}" target="_blank" rel="noopener nofollow" class="rounded-xl border border-white/20 hover:border-white/40 hover:bg-white/[0.05] active:scale-[0.98] px-7 py-3.5 font-semibold text-white transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{cta_btn2} &rarr;</a>
+            <a href="{gallery_url}" target="_blank" class="rounded-xl bg-white hover:bg-slate-100 active:scale-[0.98] px-7 py-3.5 font-semibold text-slate-950 shadow-lg shadow-white/10 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none">{cta_btn1}</a>
+            <a href="{pricing_url}" target="_blank" class="rounded-xl border border-white/20 hover:border-white/40 hover:bg-white/[0.05] active:scale-[0.98] px-7 py-3.5 font-semibold text-white transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">{cta_btn2} &rarr;</a>
           </div>
         </div>
       </div>
@@ -2250,11 +2250,11 @@ def render_site_nav(active_page="wallpapers"):
             <li><a href="{hub_url}" class="text-indigo-400 font-semibold">Wallpapers</a></li>
             <li><a href="{home_url}#faq" class="text-slate-300 hover:text-white transition-colors">FAQ</a></li>
           </ul>
-          <a href="https://tendieswallpaper.com/" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">Official Store &rarr;</a>
+          <a href="https://tendieswallpaper.com/" target="_blank" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-indigo-600/25 transition-all duration-200 focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none">Official Store &rarr;</a>
         </div>
         <div class="flex items-center gap-2 md:hidden">
           <a href="{hub_url}" class="rounded-lg bg-white/10 px-3 py-1.5 text-xs font-semibold text-white">Catalog</a>
-          <a href="https://tendieswallpaper.com/" target="_blank" rel="noopener nofollow" class="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white">Store</a>
+          <a href="https://tendieswallpaper.com/" target="_blank" class="rounded-lg bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white">Store</a>
         </div>
       </div>
     </nav>
@@ -2288,10 +2288,10 @@ def render_site_footer():
         <div>
           <h4 class="text-white font-semibold mb-4">Ecosystem &amp; Tools</h4>
           <ul class="space-y-2.5 text-slate-400">
-            <li><a href="https://tendieswallpaper.com/" target="_blank" rel="noopener nofollow" class="hover:text-white transition-colors">Nugget Wallpaper Store</a></li>
-            <li><a href="https://nugget.host/en/tutorial/nugget" target="_blank" rel="noopener nofollow" class="hover:text-white transition-colors">Nugget Install Tutorial</a></li>
-            <li><a href="https://nugget.host/" target="_blank" rel="noopener nofollow" class="hover:text-white transition-colors">Nugget iOS Tool</a></li>
-            <li><a href="https://tendieswallpaper.com/en/premium" target="_blank" rel="noopener nofollow" class="hover:text-white transition-colors">Premium Membership</a></li>
+            <li><a href="https://tendieswallpaper.com/" target="_blank" class="hover:text-white transition-colors">Nugget Wallpaper Store</a></li>
+            <li><a href="https://nuggetios.xyz/guides/getting-started" target="_blank" class="hover:text-white transition-colors">Nugget Install Tutorial</a></li>
+            <li><a href="https://nuggetios.xyz/" target="_blank" class="hover:text-white transition-colors">Nugget iOS Tool</a></li>
+            <li><a href="https://tendieswallpaper.com/en/premium" target="_blank" class="hover:text-white transition-colors">Premium Membership</a></li>
           </ul>
         </div>
         <div>
@@ -2344,7 +2344,7 @@ def build_wallpapers_hub(wallpapers):
             </div>
             <div class="mt-5 pt-3 border-t border-white/[0.08] flex items-center justify-between text-xs">
               <a href="{spoke_url}" class="text-indigo-400 hover:text-indigo-300 font-medium inline-flex items-center gap-1 transition-colors">Specifications &rarr;</a>
-              <a href="{w['target_url']}" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-indigo-600/30 hover:bg-indigo-600 border border-indigo-400/30 hover:border-indigo-400 text-white font-medium transition-all shadow-sm">Get .tendies &nearr;</a>
+              <a href="{w['target_url']}" target="_blank" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-indigo-600/30 hover:bg-indigo-600 border border-indigo-400/30 hover:border-indigo-400 text-white font-medium transition-all shadow-sm">Get .tendies &nearr;</a>
             </div>
           </div>
         </div>
@@ -2505,7 +2505,7 @@ def build_wallpaper_detail(item, all_items):
             <a href="{r_url}" class="text-white font-semibold text-sm tracking-tight hover:text-indigo-300 transition-colors line-clamp-1 block">{r['title']}</a>
             <div class="mt-3 pt-2.5 border-t border-white/[0.08] flex items-center justify-between text-xs">
               <a href="{r_url}" class="text-indigo-400 hover:text-indigo-300 font-medium">Specs &amp; Details &rarr;</a>
-              <a href="{r['target_url']}" target="_blank" rel="noopener nofollow" class="text-slate-400 hover:text-white" title="Get .tendies">&nearr;</a>
+              <a href="{r['target_url']}" target="_blank" class="text-slate-400 hover:text-white" title="Get .tendies">&nearr;</a>
             </div>
           </div>
         </div>
@@ -2740,7 +2740,7 @@ def build_wallpaper_detail(item, all_items):
 
         <!-- Call-to-action group -->
         <div class="pt-2 flex flex-wrap items-center gap-4">
-          <a href="{item['target_url']}" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-7 py-3.5 font-semibold text-white shadow-lg shadow-indigo-600/30 transition-all duration-200 text-sm sm:text-base">
+          <a href="{item['target_url']}" target="_blank" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-7 py-3.5 font-semibold text-white shadow-lg shadow-indigo-600/30 transition-all duration-200 text-sm sm:text-base">
             Get .tendies on Official Store &rarr;
           </a>
           <a href="#install-guide" class="inline-flex items-center gap-2 rounded-xl bg-white/[0.05] border border-white/10 hover:bg-white/[0.08] hover:border-white/20 active:scale-[0.98] px-5 py-3.5 font-medium text-slate-200 transition-all duration-200 text-sm sm:text-base">
@@ -2797,7 +2797,7 @@ def build_wallpaper_detail(item, all_items):
         </div>
 
         <div class="mt-8 text-center">
-          <a href="https://nugget.host/en/tutorial/nugget" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-1.5 text-xs font-mono text-indigo-400 hover:text-indigo-300 transition-colors">
+          <a href="https://nuggetios.xyz/guides/getting-started" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-mono text-indigo-400 hover:text-indigo-300 transition-colors">
             Read complete Nugget PosterBoard documentation &rarr;
           </a>
         </div>
