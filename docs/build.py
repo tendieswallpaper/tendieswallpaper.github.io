@@ -1463,7 +1463,7 @@ def build_page(loc):
     url = BASE_URL + path
     page_url = BASE_URL + (path if code != "en" else "/")
 
-    # 语言切换器：为当前激活语言添加明显的状态高光与微章
+    # Language switcher: strong active-state highlight plus a small badge
     lang_switcher_items = []
     for x in LOCALES:
         is_active = (x["code"] == code)
@@ -1484,14 +1484,14 @@ def build_page(loc):
         lang_switcher_items.append(item_html)
     lang_switcher = "".join(lang_switcher_items)
 
-    # 导航链接：精致字距与聚焦环
+    # Nav links: refined letter-spacing and focus ring
     nav_links = "".join(
         '<li><a href="%s" class="text-slate-300 hover:text-white transition-colors duration-200 text-sm font-medium focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:outline-none rounded-md px-2 py-1">%s</a></li>'
         % (h["href"], t(code, h["key"]))
         for h in NAV
     )
 
-    # 核心特性 Bento Grid：告别死板三列等长平铺，采用不对称层次布局
+    # Feature bento grid: asymmetric layered layout instead of a flat three-column row
     bento_configs = [
         # (col_span, icon_svg, badge_text)
         (
@@ -1568,7 +1568,7 @@ def build_page(loc):
                 t(code, "c%dd" % i),
             )
 
-    # .tendies 组成剖析：极客架构卡片
+    # .tendies anatomy: architecture card
     tools_html = ""
     for tool in TOOLS:
         tools_html += (
@@ -1582,7 +1582,7 @@ def build_page(loc):
             '</div>'
         ) % (tool["icon"], tool["title"].split()[0], t(code, tool["name"]), tool["title"], t(code, tool["d"]))
 
-    # 安装步骤：数字流线与阶梯卡片
+    # Install steps: numbered flow with stepped cards
     steps_html = ""
     for title_key, desc_key, num in STEPS:
         steps_html += (
@@ -1595,7 +1595,7 @@ def build_page(loc):
             '</div>'
         ) % (num, t(code, title_key), t(code, desc_key))
 
-    # 精品锁屏画廊：9:16 沉浸锁屏真机壁纸卡片（使用真实动态 GIF 预览与落地页链接）
+    # Featured gallery: 9:16 device-style lock screen cards (real animated GIF previews + landing page links)
     gallery_cards = ""
     for idx, g in enumerate(GALLERY):
         spoke_url = BASE_URL + "/wallpapers/" + g["slug"] + "/"
@@ -1630,7 +1630,7 @@ def build_page(loc):
             '</div>'
         ) % (spoke_url, g["img"], g["title"], g["tag"], spoke_url, g["title"], spoke_url, g["href"])
 
-    # FAQ 可折叠问答：精致微玻璃卡片与顺滑旋转动效
+    # FAQ accordion: frosted-glass cards with smooth chevron rotation
     faq_html = ""
     for qi, ai in FAQ:
         faq_html += (
@@ -1647,7 +1647,7 @@ def build_page(loc):
             '</details>'
         ) % (t(code, qi), t(code, ai))
 
-    # 社区链接
+    # Community links
     comm_html = ""
     for c in COMMUNITY:
         comm_html += (
@@ -1660,7 +1660,7 @@ def build_page(loc):
             '<span class="text-slate-400 text-sm leading-relaxed">%s</span></a>'
         ) % (c["href"], t(code, c["label"]), t(code, c["desc"]))
 
-    # 底部链接列
+    # Footer link columns
     footer_links = [
         ("foot_tw", [("foot_tw1", "#"), ("foot_tw2", "#about"), ("foot_tw3", "#tendies"), ("foot_tw4", "#install")]),
         ("foot_nw", [("foot_nw1", "https://tendieswallpaper.com/"), ("foot_nw2", "https://tendieswallpaper.com/en/wallpapers?sortBy=latest"), ("foot_nw3", "https://tendieswallpaper.com/en/wallpapers?sortBy=hot"), ("foot_nw4", TUTORIAL_URL)]),
@@ -1778,7 +1778,7 @@ tailwind.config = {{
 
   <main id="main-content">
     <section class="relative overflow-hidden pt-12 pb-24 lg:pt-20 lg:pb-32">
-      <!-- 柔和单色环境景深光 -->
+      <!-- Soft monochrome ambient depth light -->
       <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[380px] bg-indigo-500/15 blur-[140px] rounded-full pointer-events-none"></div>
 
       <div class="relative max-w-6xl mx-auto px-4 sm:px-6">
@@ -1803,14 +1803,14 @@ tailwind.config = {{
           </div>
         </div>
 
-        <!-- 拟态 iPhone 锁屏模型与三指标全景画卷 -->
+        <!-- Mock iPhone lock screen with the three-metric panorama -->
         <div class="mt-16 sm:mt-20 max-w-4xl mx-auto">
           <div class="relative mx-auto rounded-3xl p-3 sm:p-5 bg-gradient-to-b from-white/[0.08] to-white/[0.02] border border-white/[0.1] shadow-2xl backdrop-blur-2xl">
             <div class="rounded-2xl bg-[#080a0f] border border-white/[0.06] overflow-hidden p-6 sm:p-10 relative">
               <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-950/40 via-transparent to-transparent pointer-events-none"></div>
 
               <div class="relative grid md:grid-cols-12 gap-8 items-center">
-                <!-- 左翼特性指标 -->
+                <!-- Left feature metrics -->
                 <div class="md:col-span-4 space-y-4 text-start">
                   <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.06] hover:border-indigo-500/30 transition-colors">
                     <div class="flex items-center gap-2 font-mono text-xs text-indigo-400 uppercase tracking-wider font-semibold">
@@ -1828,28 +1828,28 @@ tailwind.config = {{
                   </div>
                 </div>
 
-                <!-- 居中拟真 iOS 锁屏动态壁纸机身 -->
+                <!-- Centered realistic iOS lock screen device body -->
                 <div class="md:col-span-4 flex justify-center">
                   <div class="w-64 sm:w-72 aspect-[9/18.5] rounded-[2.5rem] p-2.5 bg-slate-900/90 border-2 border-slate-700/60 shadow-2xl shadow-indigo-950/60 relative overflow-hidden ring-1 ring-white/10 group">
                     <div class="w-full h-full rounded-[2.1rem] overflow-hidden relative flex flex-col justify-between p-5 bg-slate-950 border border-white/10">
-                      <!-- 真实动态壁纸预览 -->
+                      <!-- Real animated wallpaper preview -->
                       <img src="https://wallpaper-oss.9527012346.xyz/nugget/previews/custom/gifs/JOJO_sbr_en.gif" alt="Dynamic Wallpaper Live Preview" class="absolute inset-0 w-full h-full object-cover object-center opacity-85 group-hover:scale-105 transition-transform duration-700 pointer-events-none will-change-transform" />
                       <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/25 to-black/80 pointer-events-none"></div>
 
-                      <!-- 灵动岛 (Dynamic Island) -->
+                      <!-- Dynamic Island -->
                       <div class="relative z-10 w-24 h-5 mx-auto bg-black rounded-full flex items-center justify-end px-2 gap-1.5 shadow-sm">
                         <span class="w-2 h-2 rounded-full bg-emerald-500/80"></span>
                       </div>
-                      <!-- 锁屏时钟与日期 -->
+                      <!-- Lock screen clock and date -->
                       <div class="relative z-10 text-center mt-2">
                         <p class="text-[10px] font-medium tracking-wide uppercase text-indigo-100/90 font-mono drop-shadow">Monday, October 14</p>
                         <div class="text-5xl font-extrabold tracking-tight text-white font-sans mt-0.5 tabular-nums drop-shadow-md" style="letter-spacing: -0.05em;">09:41</div>
                       </div>
-                      <!-- 动态壁纸徽标 -->
+                      <!-- Animated wallpaper badge -->
                       <div class="relative z-10 my-auto text-center py-4">
                         <span class="inline-block text-[11px] font-mono font-medium text-indigo-200 bg-black/60 border border-indigo-400/30 rounded-full px-3 py-1 shadow-lg backdrop-blur-md">.tendies engine active</span>
                       </div>
-                      <!-- 底部快捷按键 -->
+                      <!-- Bottom quick actions -->
                       <div class="relative z-10 flex items-center justify-between px-2 text-white/90">
                         <div class="w-9 h-9 rounded-full bg-black/50 backdrop-blur-md border border-white/20 flex items-center justify-center text-xs">🔦</div>
                         <div class="w-12 h-1 bg-white/50 rounded-full"></div>
@@ -1859,7 +1859,7 @@ tailwind.config = {{
                   </div>
                 </div>
 
-                <!-- 右翼特性指标 -->
+                <!-- Right feature metrics -->
                 <div class="md:col-span-4 space-y-4 text-start">
                   <div class="p-4 rounded-2xl bg-white/[0.03] border border-white/[0.06] hover:border-indigo-500/30 transition-colors">
                     <div class="flex items-center gap-2 font-mono text-xs text-indigo-400 uppercase tracking-wider font-semibold">
@@ -2278,7 +2278,7 @@ def build_wallpapers_hub(wallpapers):
     title = "Tendies Wallpapers Library — 60 FPS Dynamic iOS Lock Screens"
     desc = "Browse curated 60 FPS .tendies dynamic lock screen wallpapers for iPhone & iPad on iOS 17–27. Anime, sports, and motion wallpapers for Nugget without jailbreak."
 
-    # 构建卡片
+    # Build the cards
     cards_html = ""
     for w in wallpapers:
         spoke_url = BASE_URL + "/wallpapers/" + w["slug"] + "/"
@@ -2369,14 +2369,14 @@ def build_wallpapers_hub(wallpapers):
   {nav_html}
 
   <main id="main-content" class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
-    <!-- 面包屑导航 -->
+    <!-- Breadcrumb navigation -->
     <nav class="text-xs font-mono text-slate-400 flex items-center gap-2 mb-8">
       <a href="{home_url}" class="hover:text-white transition-colors">Home</a>
       <span>/</span>
       <span class="text-indigo-400">Wallpapers</span>
     </nav>
 
-    <!-- Header 区域 -->
+    <!-- Header section -->
     <div class="max-w-3xl mb-12">
       <div class="inline-flex items-center gap-2 text-xs font-medium text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 rounded-full px-3.5 py-1.5 mb-6 shadow-sm">
         <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
@@ -2389,7 +2389,7 @@ def build_wallpapers_hub(wallpapers):
         Ultra-high-definition 60 FPS animated lock screens for Nugget. Zero background battery drain, native PosterBoard layer integration on iOS 17 through 27 without jailbreak.
       </p>
 
-      <!-- 分类筛选胶囊 -->
+      <!-- Category filter pills -->
       <div class="flex flex-wrap items-center gap-2.5 mt-8 text-xs font-mono">
         <span class="px-3.5 py-1.5 rounded-xl bg-indigo-600 text-white font-semibold shadow-md shadow-indigo-600/30">All Wallpapers (4)</span>
         <span class="px-3.5 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-slate-300">Anime &amp; Manga (3)</span>
@@ -2397,12 +2397,12 @@ def build_wallpapers_hub(wallpapers):
       </div>
     </div>
 
-    <!-- 壁纸网格 -->
+    <!-- Wallpaper grid -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
       {cards_html}
     </div>
 
-    <!-- 技术架构优势 Bento 模块 -->
+    <!-- Technical advantages bento module -->
     <section class="mt-24 pt-16 border-t border-white/[0.08]">
       <div class="text-center max-w-2xl mx-auto mb-12">
         <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-white">Why .tendies Dynamic Wallpapers?</h2>
@@ -2442,7 +2442,7 @@ def build_wallpaper_detail(item, all_items):
     title = item.get("seo_title") or f"{item['title']} — Dynamic Wallpaper (.tendies)"
     desc = item.get("seo_desc") or f"Download {item['title']} dynamic .tendies wallpaper for iOS 17-26. 60 FPS fluid lock screen motion via Nugget."
 
-    # 相关推荐（排除自身）
+    # Related wallpapers (excluding itself)
     related_items = [w for w in all_items if w["slug"] != slug][:4]
     related_html = ""
     for r in related_items:
@@ -2582,7 +2582,7 @@ def build_wallpaper_detail(item, all_items):
     nav_html = render_site_nav("wallpapers")
     footer_html = render_site_footer()
 
-    # 规格指标项
+    # Spec rows
     specs = item.get("specs", {})
     specs_cards = f"""
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3.5">
@@ -2629,7 +2629,7 @@ def build_wallpaper_detail(item, all_items):
   {nav_html}
 
   <main id="main-content" class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
-    <!-- 面包屑导航 -->
+    <!-- Breadcrumb navigation -->
     <nav class="text-xs font-mono text-slate-400 flex items-center gap-2 mb-8">
       <a href="{home_url}" class="hover:text-white transition-colors">Home</a>
       <span>/</span>
@@ -2638,35 +2638,35 @@ def build_wallpaper_detail(item, all_items):
       <span class="text-indigo-400 truncate max-w-xs">{item['title']}</span>
     </nav>
 
-    <!-- 核心详情区：左侧真机预览 + 右侧参数与 CTA -->
+    <!-- Detail hero: device preview on the left, specs and CTA on the right -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-      <!-- 左侧：iPhone 锁屏真机预览模型 -->
+      <!-- Left: iPhone lock screen preview mock -->
       <div class="lg:col-span-5 flex flex-col items-center">
         <div class="w-[280px] sm:w-[320px] aspect-[9/19] rounded-[48px] border-[5px] border-slate-700/80 p-3 bg-black shadow-2xl relative overflow-hidden ring-1 ring-white/15">
           <div class="w-full h-full rounded-[40px] overflow-hidden relative flex flex-col justify-between">
-            <!-- 真实动图背景 -->
+            <!-- Real animated background -->
             <img src="{item['img']}" alt="{item['title']}" class="absolute inset-0 w-full h-full object-cover object-center" />
             <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/75 pointer-events-none"></div>
 
-            <!-- 顶部状态栏 -->
+            <!-- Status bar -->
             <div class="relative z-10 flex items-center justify-between px-3 pt-2 text-[11px] font-mono text-white/90 drop-shadow">
               <span>09:41</span>
               <span class="w-16 h-4 bg-black/80 rounded-full border border-white/10 shadow-sm"></span>
               <span>5G</span>
             </div>
 
-            <!-- 锁屏时钟 -->
+            <!-- Lock screen clock -->
             <div class="relative z-10 text-center mt-6">
               <div class="text-[12px] font-medium text-white/90 drop-shadow">Wednesday, September 16</div>
               <div class="text-6xl font-bold tracking-tight text-white font-sans drop-shadow-lg">09:41</div>
             </div>
 
-            <!-- 动态壁纸标识 -->
+            <!-- Animated wallpaper marker -->
             <div class="relative z-10 my-auto text-center py-4">
               <span class="inline-block text-[11px] font-mono font-medium text-indigo-200 bg-black/60 border border-indigo-400/30 rounded-full px-3 py-1 shadow-lg backdrop-blur-md">.tendies engine active</span>
             </div>
 
-            <!-- 底部快捷按键与 Home 条 -->
+            <!-- Bottom quick actions and home indicator -->
             <div class="relative z-10 pb-2">
               <div class="flex items-center justify-between px-3 text-white/90 mb-3">
                 <div class="w-9 h-9 rounded-full bg-black/50 backdrop-blur-md border border-white/20 flex items-center justify-center text-xs">🔦</div>
@@ -2682,7 +2682,7 @@ def build_wallpaper_detail(item, all_items):
         </div>
       </div>
 
-      <!-- 右侧：元数据、参数矩阵与 CTA -->
+      <!-- Right: metadata, spec matrix and CTA -->
       <div class="lg:col-span-7 space-y-6">
         <div class="flex flex-wrap items-center gap-2">
           <span class="px-3 py-1 bg-indigo-500/10 border border-indigo-400/30 text-indigo-300 rounded-full text-xs font-mono font-medium">{item['category']}</span>
@@ -2698,7 +2698,7 @@ def build_wallpaper_detail(item, all_items):
           {item['description']}
         </p>
 
-        <!-- 行动召唤组 -->
+        <!-- Call-to-action group -->
         <div class="pt-2 flex flex-wrap items-center gap-4">
           <a href="{item['target_url']}" target="_blank" rel="noopener nofollow" class="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] px-7 py-3.5 font-semibold text-white shadow-lg shadow-indigo-600/30 transition-all duration-200 text-sm sm:text-base">
             Get .tendies on Official Store &rarr;
@@ -2708,7 +2708,7 @@ def build_wallpaper_detail(item, all_items):
           </a>
         </div>
 
-        <!-- 规格矩阵表格 -->
+        <!-- Spec matrix table -->
         <div class="pt-4">
           <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider font-semibold mb-3">Technical Specifications</h2>
           {specs_cards}
@@ -2716,7 +2716,7 @@ def build_wallpaper_detail(item, all_items):
       </div>
     </div>
 
-    <!-- 安装指导模块 -->
+    <!-- Install guide module -->
     <section id="install-guide" class="mt-24 pt-16 border-t border-white/[0.08]">
       <div class="max-w-3xl mx-auto">
         <div class="text-center mb-12">
@@ -2764,7 +2764,7 @@ def build_wallpaper_detail(item, all_items):
       </div>
     </section>
 
-    <!-- 相关壁纸横向互链 -->
+    <!-- Related wallpapers cross-links -->
     <section class="mt-24 pt-16 border-t border-white/[0.08]">
       <div class="flex items-center justify-between mb-8">
         <div>
@@ -2788,7 +2788,7 @@ def main():
     here = os.path.dirname(os.path.abspath(__file__))
     urls = []
 
-    # 1. 生成多语言首页
+    # 1. Build the localized home pages
     for loc in LOCALES:
         page = build_page(loc)
         out_dir = here if loc["code"] == "en" else os.path.join(here, loc["path"].strip("/"))
@@ -2798,7 +2798,7 @@ def main():
         urls.append(BASE_URL + (loc["path"] if loc["code"] != "en" else "/"))
         print("wrote", os.path.join(out_dir, "index.html"))
 
-    # 2. 生成 Programmatic SEO: Wallpapers Hub 目录页
+    # 2. Build the programmatic-SEO wallpapers hub page
     wallpapers_hub_html = build_wallpapers_hub(WALLPAPERS)
     hub_dir = os.path.join(here, "wallpapers")
     os.makedirs(hub_dir, exist_ok=True)
@@ -2807,7 +2807,7 @@ def main():
     urls.append(BASE_URL + "/wallpapers/")
     print("wrote", os.path.join(hub_dir, "index.html"))
 
-    # 3. 生成 Programmatic SEO: 各壁纸 Spoke 独立落地页
+    # 3. Build one programmatic-SEO landing page per wallpaper
     for item in WALLPAPERS:
         detail_html = build_wallpaper_detail(item, WALLPAPERS)
         item_dir = os.path.join(hub_dir, item["slug"])
@@ -2817,7 +2817,7 @@ def main():
         urls.append(BASE_URL + "/wallpapers/" + item["slug"] + "/")
         print("wrote", os.path.join(item_dir, "index.html"))
 
-    # 4. 生成 AI-SEO llms.txt
+    # 4. Build the AI-SEO llms.txt
     llms_txt = (
         "# Tendies Wallpaper\n\n"
         "> Tendies Wallpaper is a curated collection of dynamic, animated lock-screen wallpapers for iPhone and iPad, installed via the open-source Nugget tool with a .tendies file format. No jailbreak is required, supporting iOS & iPadOS 17 through 27.\n\n"
@@ -2846,7 +2846,7 @@ def main():
     with open(os.path.join(here, "llms.txt"), "w", encoding="utf-8") as fp:
         fp.write(llms_txt)
 
-    # 5. 生成 robots.txt
+    # 5. Build robots.txt
     robots = (
         "User-agent: *\n"
         "Allow: /\n"
@@ -2881,7 +2881,7 @@ def main():
     with open(os.path.join(here, "robots.txt"), "w", encoding="utf-8") as fp:
         fp.write(robots)
 
-    # 6. 生成 sitemap.xml
+    # 6. Build sitemap.xml
     sitemap_urls = list(urls) + [BASE_URL + "/llms.txt"]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u in sitemap_urls:

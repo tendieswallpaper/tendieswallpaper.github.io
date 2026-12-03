@@ -2,11 +2,14 @@
 # Finder metadata
 .DS_Store
 
+# Agent workspace data
+.workbuddy-ai/
+
 # Thumbnails
 ._*
 
 # Custom folder icons
-Icon
+Icon
 
 # Volume root files
 .DocumentRevisions-V100
