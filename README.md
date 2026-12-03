@@ -3,8 +3,8 @@
   <img src="https://tendieswallpaper.com/favicon/apple-touch-icon.png" alt="TendiesWallpaper App Icon" width="128">
   <br>
   <h1>Tendies Wallpaper</h1>
-  <p><strong>Write animated wallpapers straight to your Lock Screen — no computer, one tap on the phone</strong></p>
-  <p>Browse the library, pick a pack, and write it into the system Lock Screen. No jailbreak, no cables, no Xcode.</p>
+  <p><strong>Animated Lock Screen wallpapers for every iPhone on iOS 17–27</strong></p>
+  <p>One tap on the phone with the TendiesWallpaper IPA (iOS 26.2–27), or a USB desktop tool — Nugget for 17–26, GoldenNugget for 26.2–27. No jailbreak.</p>
   <p>
     <strong>English</strong> ·
     <a href="./README.es.md">Español</a> ·
@@ -17,7 +17,8 @@
     <a href="./README.hi.md">हिन्दी</a>
   </p>
   <img alt="Version" src="https://img.shields.io/badge/Version-v3.0.0-6B4EFF?style=flat-square">
-  <img alt="Platform" src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-26.0%2B-FF6B7A?style=flat-square">
+  <img alt="Platform" src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-17%E2%80%9327-FF6B7A?style=flat-square">
+  <img alt="On-device IPA" src="https://img.shields.io/badge/On%20device-26.2%2B-6B4EFF?style=flat-square">
   <img alt="IPA Size" src="https://img.shields.io/badge/IPA-~7.4%20MB-10B981?style=flat-square">
   <a href="https://tendieswallpaper.com/"><img alt="Library" src="https://img.shields.io/badge/Library-tendieswallpaper.com-6366F1?style=flat-square"></a>
   <img alt="License" src="https://img.shields.io/badge/License-GPLv3-blue?style=flat-square">
@@ -35,15 +36,23 @@
   <sub>▲ A few packs from the library — 60 FPS native motion, depth effect, zero idle battery drain</sub>
 </div>
 
-> [!WARNING]
-> **iOS version check**: one-tap Lock Screen writing needs **iOS / iPadOS 26.2 or later** (26.2 – 26.7.2 and every iOS 27 release). On **26.0 – 26.1** the app still runs, but you can only browse and save wallpapers — no applying. Full compatibility table and setup guide: [official install tutorial](https://tendieswallpaper.com/tutorial/tendieswallpaper-ipa).
+> [!IMPORTANT]
+> **Every iOS version is supported — with the right tool.** The same `.tendies` packs work across **iOS / iPadOS 17–27**:
+>
+> | iOS / iPadOS | Use | Method |
+> | :--- | :--- | :--- |
+> | **17.0 – 26.1** | [Nugget](https://tendieswallpaper.com/application/nugget) | Desktop tool over USB, full feature set |
+> | **26.2 – 26.x** | [TendiesWallpaper IPA](https://tendieswallpaper.com/application/tendieswallpaper-ipa) (one tap, on device) · [GoldenNugget](https://tendieswallpaper.com/application/golden-nugget) or Nugget (desktop) | Pick whatever suits you |
+> | **27.0 – 27.x** | [TendiesWallpaper IPA](https://tendieswallpaper.com/application/tendieswallpaper-ipa) or [GoldenNugget](https://tendieswallpaper.com/application/golden-nugget) | On-device or desktop |
+>
+> The **TendiesWallpaper IPA supports all of iOS / iPadOS 26.2 – 27.x**. On older systems the wallpapers are applied with Nugget instead. **Never use Nugget on iOS 27** — the upstream project warns of data loss.
 
 ---
 
 ## ✨ What it does
 
 - **🗂 Wallpaper library** — browse, search, filter and bookmark `.tendies` packs, keep them offline, and open a pack straight from the Files app to import it.
-- **⚡ One-tap write** — the app writes the pack into the system PosterBoard container itself, skipping the computer, the profile dance and the manual backup.
+- **⚡ One-tap write (iOS 26.2–27)** — the IPA writes the pack into the system PosterBoard container itself, skipping the computer, the profile dance and the manual backup. Older systems use the desktop tools below with the very same packs.
 - **🎬 Real motion, not a slideshow** — continuous 60 FPS animation on the native lock screen compositor, plus a depth effect that layers the subject in front of the clock.
 - **🧭 Guided setup** — the first launch walks you through two steps that are really checked: connect the free **LocalDevVPN**, then **Start pairing** and enter the 6-digit code under *Settings → Privacy & Security → Developer*. Reopen the guide any time from **Mine → Guide**.
 - **👤 Mine** — account and membership, orders, saved wallpapers, interface language, write-channel settings and About, all on one page.
@@ -54,9 +63,20 @@
 
 ## 📲 Install
 
-Runs on **iOS / iPadOS 26.0 and later** on iPhone and iPad; one-tap writing needs **26.2+**. No jailbreak required. Every signing tool is covered step by step in the [official tutorial](https://tendieswallpaper.com/tutorial/tendieswallpaper-ipa).
+The same `.tendies` wallpapers work on **iOS / iPadOS 17–27**. Pick the tool that matches your system:
 
-### Option 1 — Add the source in one tap (recommended, in-app updates)
+| Tool | Runs on | iOS / iPadOS | Method |
+| :--- | :--- | :--- | :--- |
+| **[TendiesWallpaper IPA](https://tendieswallpaper.com/application/tendieswallpaper-ipa)** | iPhone / iPad | **26.2 – 27.x** | On-device, one tap, no computer |
+| **[Nugget](https://tendieswallpaper.com/application/nugget)** | macOS (Intel + Apple silicon), Windows, Linux | **17.0 – 26.x** (full set through 26.1) | Desktop, USB |
+| **[GoldenNugget](https://tendieswallpaper.com/application/golden-nugget)** | macOS (Intel + Apple silicon), Windows, Linux | **26.2 – 27.x** | Desktop, USB |
+
+**Desktop downloads** (all platforms): [https://nuggetios.xyz/download](https://nuggetios.xyz/download). Full notes: [Nugget](https://tendieswallpaper.com/application/nugget) · [GoldenNugget](https://tendieswallpaper.com/application/golden-nugget) · [all applications](https://tendieswallpaper.com/application).
+
+> [!WARNING]
+> **Do not use Nugget on iOS 27** — the upstream project warns of data loss. Use GoldenNugget or the TendiesWallpaper IPA there. Both desktop tools change system files: take a full backup before applying anything.
+
+### Option 1 — Add the source in one tap (IPA on iOS 26.2–27, recommended)
 
 <p>
   <a href="https://altdirect.app/?url=https%3A%2F%2Ftendieswallpaper.com%2Fapi%2Fsideloading-store%2Fapps.json&r=sidestore"><img alt="Add to SideStore" src="https://img.shields.io/badge/Add%20to-SideStore-7C3AED?style=for-the-badge"></a>
@@ -72,7 +92,7 @@ Or copy the source address and add it by hand:
 - **AltStore-specific source**: `https://tendieswallpaper.com/api/sideloading-store/alt-store.json`
 - **ESign (轻松签) source**: `https://tendieswallpaper.com/api/sideloading-store/esign.json`
 
-### Option 2 — Download the IPA and sign it yourself
+### Option 2 — Download the IPA and sign it yourself (iOS 26.2–27)
 
 Grab `TendiesWallpaper_v3.0.0.132.ipa` from the **[latest release](https://github.com/tendieswallpaper/tendieswallpaper-ipa-releases/releases/latest)**, then sign it with one of these tools:
 
@@ -89,9 +109,18 @@ Grab `TendiesWallpaper_v3.0.0.132.ipa` from the **[latest release](https://githu
 > [!IMPORTANT]
 > Wallpaper writing needs the **App Group** entitlement (`group.com.tendieswallpaper.EQ`). SideStore, AltStore and Feather preserve it. Other tools can install the app, but if the profile does not carry App Groups the wallpaper may never appear — reinstall with one of those three if that happens. A developer certificate that includes App Groups lasts up to a year and avoids the 7-day refresh.
 
+### Option 3 — Apply with a desktop tool (iOS 17–27)
+
+1. Download **Nugget** (17.0–26.x) or **GoldenNugget** (26.2–27.x) from [nuggetios.xyz/download](https://nuggetios.xyz/download) — macOS (Intel + Apple silicon), Windows and Linux builds are available.
+2. Back up the iPhone, connect it over USB and trust the computer. Windows needs Apple Devices or iTunes; Linux needs `usbmuxd` and `libimobiledevice`.
+3. Download a `.tendies` pack, import it in the tool's **PosterBoard** section and apply it.
+4. Reboot if asked, then long-press the Lock Screen → **`+`** → pick the wallpaper from the *"Wallpapers designed for your iPhone"* row.
+
+Step-by-step desktop instructions: [full install guide](https://tendieswallpaper.com/tutorial).
+
 ---
 
-## 🚀 First wallpaper, step by step
+## 🚀 First wallpaper on-device (iOS 26.2–27)
 
 1. **Back up** the device first (iCloud or a local Finder / iTunes backup).
 2. **Install and trust** the signed app: Settings → General → VPN & Device Management → trust the profile. Turn on Developer Mode if iOS asks, then open TendiesWallpaper.
@@ -121,6 +150,8 @@ Each pack is built for OLED Super Retina displays, with Dynamic Island avoidance
 ## 🔗 Ecosystem & community
 
 - 🌟 **Wallpaper library**: [tendieswallpaper.com](https://tendieswallpaper.com/)
+- 🛠️ **All install tools**: [Nugget · GoldenNugget · TendiesWallpaper IPA · Erosion](https://tendieswallpaper.com/application)
+- ⬇️ **Desktop downloads**: [nuggetios.xyz/download](https://nuggetios.xyz/download) (macOS Intel + Apple silicon, Windows, Linux)
 - 📖 **IPA install tutorial**: [tendieswallpaper.com/tutorial/tendieswallpaper-ipa](https://tendieswallpaper.com/tutorial/tendieswallpaper-ipa)
 - 📚 **Full catalogue site**: [tendieswallpaper.github.io](https://tendieswallpaper.github.io/)
 - 💎 **Membership & pass**: [tendieswallpaper.com/en/premium](https://tendieswallpaper.com/en/premium)
