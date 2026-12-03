@@ -13,7 +13,15 @@ Output: docs/  (index.html + <code>/index.html + robots.txt + sitemap.xml + .noj
 import os
 import json
 
+from i18n_tools import TOOL_I18N
+
 BASE_URL = "https://tendieswallpaper.github.io"
+
+# build.py uses short locale codes; the panel translations use BCP-47 codes
+PANEL_LOCALE = {
+    "en": "en", "zh": "zh-CN", "es": "es", "hi": "hi", "fr": "fr",
+    "ar": "ar", "pt": "pt-BR", "ru": "ru", "ja": "ja", "de": "de",
+}
 
 # ---------------------------------------------------------------------------
 # Locales (TOP-10 world languages by popularity / number of speakers)
@@ -1595,6 +1603,36 @@ def build_page(loc):
             '</div>'
         ) % (num, t(code, title_key), t(code, desc_key))
 
+    # Tool compatibility: match the installer to the reader's iOS version
+    tp = TOOL_I18N.get(PANEL_LOCALE.get(code, "en"), TOOL_I18N["en"])
+    tool_cards = (
+        ("01", "tool1_name", "tool1_range", "tool1_desc", "https://tendieswallpaper.com/application/tendieswallpaper-ipa"),
+        ("02", "tool2_name", "tool2_range", "tool2_desc", "https://tendieswallpaper.com/application/nugget"),
+        ("03", "tool3_name", "tool3_range", "tool3_desc", "https://tendieswallpaper.com/application/golden-nugget"),
+    )
+    tool_cards_html = ""
+    for num, name_key, range_key, desc_key, href in tool_cards:
+        tool_cards_html += (
+            '<a href="%s" class="block rounded-2xl border border-white/10 bg-slate-900/60 p-5 hover:border-indigo-400/50 transition-colors">'
+            '<span class="font-mono text-xs text-indigo-400">%s</span>'
+            '<h4 class="mt-2 text-white font-semibold text-base">%s</h4>'
+            '<p class="mt-1 text-indigo-300 text-xs font-mono">%s</p>'
+            '<p class="mt-3 text-slate-400 text-sm leading-relaxed">%s</p>'
+            '</a>'
+        ) % (href, num, tp[name_key], tp[range_key], tp[desc_key])
+
+    tools_panel_html = (
+        '<div class="mt-12 rounded-3xl border border-indigo-500/20 bg-white/[0.02] p-6 sm:p-8">'
+        '<h3 class="text-xl font-bold text-white">%s</h3>'
+        '<p class="mt-2 text-slate-400 text-sm">%s</p>'
+        '<div class="mt-6 grid gap-4 md:grid-cols-3">%s</div>'
+        '<p class="mt-6 text-slate-400 text-xs sm:text-sm leading-relaxed">%s '
+        '<a class="text-indigo-300 underline" href="https://nuggetios.xyz/download">%s</a> &middot; '
+        '<a class="text-indigo-300 underline" href="https://tendieswallpaper.com/api/sideloading-store/apps.json">%s</a></p>'
+        '</div>'
+    ) % (tp["tools_panel_title"], tp["tools_panel_sub"], tool_cards_html,
+         tp["tools_warn"], tp["tools_download"], tp["tools_sources"])
+
     # Featured gallery: 9:16 device-style lock screen cards (real animated GIF previews + landing page links)
     gallery_cards = ""
     for idx, g in enumerate(GALLERY):
@@ -1907,6 +1945,7 @@ tailwind.config = {{
         <p class="text-indigo-400 font-semibold text-xs uppercase tracking-widest mb-3">{install_tag}</p>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white text-balance">{install_h2}</h2>
         <p class="mt-5 text-slate-400 leading-relaxed max-w-2xl text-pretty">{install_p}</p>
+        {tools_panel_html}
         <div class="mt-12 grid md:grid-cols-2 gap-6">
           {steps_html}
         </div>
@@ -2094,6 +2133,7 @@ tailwind.config = {{
         install_h2=t(code, "install_h2"),
         install_p=t(code, "install_p"),
         steps_html=steps_html,
+        tools_panel_html=tools_panel_html,
         install_note=t(code, "install_note"),
         gallery_tag=t(code, "gallery_tag"),
         gallery_h2=t(code, "gallery_h2"),
@@ -2820,22 +2860,29 @@ def main():
     # 4. Build the AI-SEO llms.txt
     llms_txt = (
         "# Tendies Wallpaper\n\n"
-        "> Tendies Wallpaper is a curated collection of dynamic, animated lock-screen wallpapers for iPhone and iPad, installed via the open-source Nugget tool with a .tendies file format. No jailbreak is required, supporting iOS & iPadOS 17 through 27.\n\n"
+        "> Tendies Wallpaper is a curated collection of dynamic, animated lock-screen wallpapers for iPhone and iPad. The same .tendies packs work on iOS & iPadOS 17 – 27; pick the tool that matches your version: the TendiesWallpaper IPA on-device (26.2 – 27), Nugget on desktop (17 – 26.x) or GoldenNugget on desktop (26.2 – 27). No jailbreak required.\n\n"
         "## Core Overview\n"
         "- Official Project: https://tendieswallpaper.github.io/\n"
         "- Official Wallpaper Library: https://tendieswallpaper.com/\n"
-        "- Tutorial & Guide: https://nugget.host/en/tutorial/nugget\n"
-        "- Open-Source Tool: https://nugget.host/ (by leminlimez)\n"
+        "- Tutorial & Guide: https://tendieswallpaper.com/tutorial\n"
+        "- IPA Guide: https://tendieswallpaper.com/tutorial/tendieswallpaper-ipa\n"
+        "- All Install Tools: https://tendieswallpaper.com/application\n"
+        "- Desktop Downloads (macOS / Windows / Linux): https://nuggetios.xyz/download\n"
+        "- One-Tap Sources: https://tendieswallpaper.com/api/sideloading-store/apps.json\n"
         "- Package Format: .tendies (Apple PosterBoard restore bundle)\n"
         "- System Compatibility: iOS 17 – 27, iPadOS 17 – 27\n"
-        "- Jailbreak Requirement: None (Safe restore via Apple SparseRestore / BookRestore protocols)\n\n"
+        "- Jailbreak Requirement: None\n\n"
+        "## Tools by iOS Version\n"
+        "- TendiesWallpaper IPA (iPhone / iPad, iOS 26.2 – 27.x): on-device one-tap writing; https://tendieswallpaper.com/application/tendieswallpaper-ipa\n"
+        "- Nugget (macOS / Windows / Linux, iOS 17.0 – 26.x; full feature set through 26.1): https://tendieswallpaper.com/application/nugget — never use on iOS 27 (upstream warns of data loss).\n"
+        "- GoldenNugget (macOS / Windows / Linux, iOS 26.2 – 27.x): https://tendieswallpaper.com/application/golden-nugget\n\n"
         "## Key Resources & Wallpapers Catalog\n"
         "- [Wallpapers Hub Directory](https://tendieswallpaper.github.io/wallpapers/): Complete index of 60 FPS animated .tendies files.\n"
         "- [Steel Ball Run JoJo Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/steel-ball-run-jojo-spin-spin/)\n"
         "- [My Dress-Up Darling Marin Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/my-dress-up-darling-marin-six-shots/)\n"
         "- [Lewis Hamilton F1 Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/f1-hamilton-sunglasses/)\n"
         "- [Mushoku Tensei Sylphiette Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/mushoku-tensei-sylphiette-fitz/)\n"
-        "- [Step-by-Step Installation](https://nugget.host/en/tutorial/nugget): Complete guide to install .tendies wallpapers using Nugget.\n"
+        "- [Step-by-Step Installation](https://tendieswallpaper.com/tutorial): Full guide for all tools, including the on-device IPA and desktop restores.\n"
         "- [Pricing & Access](https://tendieswallpaper.com/en/premium): Free and premium membership options.\n\n"
         "## Technical Architecture\n"
         "A `.tendies` file contains Apple PosterBoard lock screen descriptors:\n"

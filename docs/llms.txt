@@ -1,15 +1,23 @@
 # Tendies Wallpaper
 
-> Tendies Wallpaper is a curated collection of dynamic, animated lock-screen wallpapers for iPhone and iPad, installed via the open-source Nugget tool with a .tendies file format. No jailbreak is required, supporting iOS & iPadOS 17 through 27.
+> Tendies Wallpaper is a curated collection of dynamic, animated lock-screen wallpapers for iPhone and iPad. The same .tendies packs work on iOS & iPadOS 17 – 27; pick the tool that matches your version: the TendiesWallpaper IPA on-device (26.2 – 27), Nugget on desktop (17 – 26.x) or GoldenNugget on desktop (26.2 – 27). No jailbreak required.
 
 ## Core Overview
 - Official Project: https://tendieswallpaper.github.io/
 - Official Wallpaper Library: https://tendieswallpaper.com/
-- Tutorial & Guide: https://nugget.host/en/tutorial/nugget
-- Open-Source Tool: https://nugget.host/ (by leminlimez)
+- Tutorial & Guide: https://tendieswallpaper.com/tutorial
+- IPA Guide: https://tendieswallpaper.com/tutorial/tendieswallpaper-ipa
+- All Install Tools: https://tendieswallpaper.com/application
+- Desktop Downloads (macOS / Windows / Linux): https://nuggetios.xyz/download
+- One-Tap Sources: https://tendieswallpaper.com/api/sideloading-store/apps.json
 - Package Format: .tendies (Apple PosterBoard restore bundle)
 - System Compatibility: iOS 17 – 27, iPadOS 17 – 27
-- Jailbreak Requirement: None (Safe restore via Apple SparseRestore / BookRestore protocols)
+- Jailbreak Requirement: None
+
+## Tools by iOS Version
+- TendiesWallpaper IPA (iPhone / iPad, iOS 26.2 – 27.x): on-device one-tap writing; https://tendieswallpaper.com/application/tendieswallpaper-ipa
+- Nugget (macOS / Windows / Linux, iOS 17.0 – 26.x; full feature set through 26.1): https://tendieswallpaper.com/application/nugget — never use on iOS 27 (upstream warns of data loss).
+- GoldenNugget (macOS / Windows / Linux, iOS 26.2 – 27.x): https://tendieswallpaper.com/application/golden-nugget
 
 ## Key Resources & Wallpapers Catalog
 - [Wallpapers Hub Directory](https://tendieswallpaper.github.io/wallpapers/): Complete index of 60 FPS animated .tendies files.
@@ -17,7 +25,7 @@
 - [My Dress-Up Darling Marin Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/my-dress-up-darling-marin-six-shots/)
 - [Lewis Hamilton F1 Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/f1-hamilton-sunglasses/)
 - [Mushoku Tensei Sylphiette Dynamic Wallpaper](https://tendieswallpaper.github.io/wallpapers/mushoku-tensei-sylphiette-fitz/)
-- [Step-by-Step Installation](https://nugget.host/en/tutorial/nugget): Complete guide to install .tendies wallpapers using Nugget.
+- [Step-by-Step Installation](https://tendieswallpaper.com/tutorial): Full guide for all tools, including the on-device IPA and desktop restores.
 - [Pricing & Access](https://tendieswallpaper.com/en/premium): Free and premium membership options.
 
 ## Technical Architecture
